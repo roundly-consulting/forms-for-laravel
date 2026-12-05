@@ -8,6 +8,6 @@ final class ReviewsDisabledException extends FormsException
 {
     public static function make(): self
     {
-        return new self((string) trans('forms::messages.reviews_disabled'));
+        return new self((string) trans('forms::messages.reviews_disabled', ['setting' => 'forms.approvals.enabled']));
     }
 }

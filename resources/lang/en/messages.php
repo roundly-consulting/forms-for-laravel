@@ -19,7 +19,7 @@ return [
         'array' => 'list',
         'datetime' => 'date',
     ],
-    'reviews_disabled' => 'Submission reviews are disabled. Enable forms.approvals.enabled to route submissions through the approvals engine.',
+    'reviews_disabled' => 'Submission reviews are disabled. Enable :setting to route submissions through the approvals engine.',
     'submission_not_reviewable' => 'Submission [:uuid] cannot be reviewed while it is a draft.',
     'submission_review_without_reviewers' => 'Submission [:uuid] cannot be reviewed without naming its reviewers: pass them to requiring().',
 ];

@@ -19,7 +19,7 @@ return [
         'array' => 'zoznam hodnôt',
         'datetime' => 'platný dátum',
     ],
-    'reviews_disabled' => 'Schvaľovanie odpovedí je vypnuté. Zapnite forms.approvals.enabled, aby odpovede prechádzali schvaľovacím procesom.',
+    'reviews_disabled' => 'Schvaľovanie odpovedí je vypnuté. Zapnite :setting, aby odpovede prechádzali schvaľovacím procesom.',
     'submission_not_reviewable' => 'Odpoveď [:uuid] nie je možné odoslať na schválenie, kým je konceptom.',
     'submission_review_without_reviewers' => 'Odpoveď [:uuid] nie je možné odoslať na schválenie bez určenia schvaľovateľov: odovzdajte ich metóde requiring().',
 ];
