@@ -5,9 +5,11 @@ declare(strict_types=1);
 namespace RoundlyConsulting\Forms\Actions;
 
 use Illuminate\Http\Request;
+use Illuminate\Support\Arr;
 use Illuminate\Support\Collection;
 use RoundlyConsulting\Forms\Models\Field;
 use RoundlyConsulting\Forms\Models\Form;
+use RoundlyConsulting\Forms\Resolvers\AttachesToSubmission;
 
 final readonly class ValidateSubmissionAction
 {
@@ -36,7 +38,7 @@ final readonly class ValidateSubmissionAction
             ->filter(fn (Field $field): bool => $field->isVisible($input));
 
         $validator = validator(
-            data: $input,
+            data: $this->withoutStrayUploads($input, $request, $fieldsToValidate),
             rules: $fieldsToValidate->mapWithKeys(fn (Field $field): array => [
                 $field->path() => $field->validations,
             ])->all(),
@@ -50,6 +52,34 @@ final readonly class ValidateSubmissionAction
         $this->validateFieldTypes->execute($form, $request);
 
         return $validated;
+    }
+
+    /**
+     * A field whose resolver stores the plain value, not an upload, is validated on that value:
+     * `all()` lets a file at the same path win, so `max`, `size` or `required` would measure the
+     * upload while the plain value is stored.
+     *
+     * @param  array<array-key, mixed>  $input
+     * @param  Collection<int, Field>  $fields
+     * @return array<array-key, mixed>
+     */
+    private function withoutStrayUploads(array $input, Request $request, Collection $fields): array
+    {
+        foreach ($fields as $field) {
+            $path = $field->path();
+
+            if (! $request->hasFile($path) || $field->resolver() instanceof AttachesToSubmission) {
+                continue;
+            }
+
+            if (Arr::has($request->input(), $path)) {
+                data_set($input, $path, $request->input($path));
+            } else {
+                Arr::forget($input, $path);
+            }
+        }
+
+        return $input;
     }
 
     /**
