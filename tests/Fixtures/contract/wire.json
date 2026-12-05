@@ -1,0 +1,1074 @@
+{
+    "synced": [
+        "contact"
+    ],
+    "resynced": [
+        "contact"
+    ],
+    "rows": {
+        "forms": [
+            {
+                "id": 1,
+                "key": "contact",
+                "name": "Contact us",
+                "expires_at": "2099-01-02 03:04:05",
+                "is_public": true,
+                "deleted_token": 0
+            }
+        ],
+        "groups": [
+            {
+                "id": 1,
+                "key": "about",
+                "name": "About you",
+                "order": 0
+            },
+            {
+                "id": 2,
+                "key": "more",
+                "name": "More",
+                "order": 5
+            }
+        ],
+        "fields": [
+            {
+                "id": 1,
+                "group_id": 1,
+                "key": "name",
+                "name": "Name",
+                "help": "Your full name",
+                "type": "text",
+                "autofill": "RoundlyConsulting\\Forms\\Tests\\testable\\CustomAutofill",
+                "options": null,
+                "validations": [
+                    "required",
+                    "max:50"
+                ],
+                "conditions": null,
+                "messages": null,
+                "order": 0
+            },
+            {
+                "id": 2,
+                "group_id": 1,
+                "key": "email",
+                "name": "Email",
+                "help": null,
+                "type": "email",
+                "autofill": null,
+                "options": null,
+                "validations": [
+                    "required",
+                    "email"
+                ],
+                "conditions": null,
+                "messages": {
+                    "email": "Check your :attribute."
+                },
+                "order": 1
+            },
+            {
+                "id": 3,
+                "group_id": 1,
+                "key": "size",
+                "name": "Size",
+                "help": null,
+                "type": "select",
+                "autofill": null,
+                "options": {
+                    "sm": "Small",
+                    "md": "Medium",
+                    "lg": "Large",
+                    "10": "Ten"
+                },
+                "validations": null,
+                "conditions": null,
+                "messages": null,
+                "order": 2
+            },
+            {
+                "id": 4,
+                "group_id": 1,
+                "key": "age",
+                "name": "Age",
+                "help": null,
+                "type": "number",
+                "autofill": "30",
+                "options": null,
+                "validations": null,
+                "conditions": null,
+                "messages": null,
+                "order": 3
+            },
+            {
+                "id": 5,
+                "group_id": 2,
+                "key": "kind",
+                "name": "Kind",
+                "help": null,
+                "type": "text",
+                "autofill": null,
+                "options": null,
+                "validations": null,
+                "conditions": null,
+                "messages": null,
+                "order": 0
+            },
+            {
+                "id": 6,
+                "group_id": 2,
+                "key": "vat",
+                "name": "VAT",
+                "help": null,
+                "type": "text",
+                "autofill": null,
+                "options": null,
+                "validations": [
+                    "required"
+                ],
+                "conditions": [
+                    {
+                        "field": "kind",
+                        "value": "business"
+                    }
+                ],
+                "messages": null,
+                "order": 0
+            },
+            {
+                "id": 7,
+                "group_id": 2,
+                "key": "name",
+                "name": "Company",
+                "help": null,
+                "type": "text",
+                "autofill": null,
+                "options": null,
+                "validations": null,
+                "conditions": null,
+                "messages": null,
+                "order": 2
+            },
+            {
+                "id": 8,
+                "group_id": 2,
+                "key": "agree",
+                "name": "Agree",
+                "help": null,
+                "type": "checkbox",
+                "autofill": null,
+                "options": null,
+                "validations": null,
+                "conditions": null,
+                "messages": null,
+                "order": 3
+            },
+            {
+                "id": 9,
+                "group_id": 2,
+                "key": "born",
+                "name": "Born",
+                "help": null,
+                "type": "date",
+                "autofill": null,
+                "options": null,
+                "validations": null,
+                "conditions": null,
+                "messages": null,
+                "order": 4
+            },
+            {
+                "id": 10,
+                "group_id": 2,
+                "key": "note",
+                "name": "Note",
+                "help": null,
+                "type": "textarea",
+                "autofill": null,
+                "options": null,
+                "validations": null,
+                "conditions": null,
+                "messages": null,
+                "order": 5
+            }
+        ],
+        "submissions": [
+            {
+                "id": 1,
+                "uuid": "U1",
+                "form_submission_id": 1,
+                "sender_type": "submitter",
+                "sender_id": 1,
+                "field_id": 4,
+                "value": {
+                    "value": "41"
+                },
+                "status": "final"
+            },
+            {
+                "id": 2,
+                "uuid": "U1",
+                "form_submission_id": 1,
+                "sender_type": "submitter",
+                "sender_id": 1,
+                "field_id": 2,
+                "value": {
+                    "value": "ann@example.com"
+                },
+                "status": "final"
+            },
+            {
+                "id": 3,
+                "uuid": "U1",
+                "form_submission_id": 1,
+                "sender_type": "submitter",
+                "sender_id": 1,
+                "field_id": 1,
+                "value": {
+                    "value": "Ann"
+                },
+                "status": "final"
+            },
+            {
+                "id": 4,
+                "uuid": "U1",
+                "form_submission_id": 1,
+                "sender_type": "submitter",
+                "sender_id": 1,
+                "field_id": 3,
+                "value": {
+                    "value": "md"
+                },
+                "status": "final"
+            },
+            {
+                "id": 5,
+                "uuid": "U1",
+                "form_submission_id": 1,
+                "sender_type": "submitter",
+                "sender_id": 1,
+                "field_id": 8,
+                "value": {
+                    "value": "1"
+                },
+                "status": "final"
+            },
+            {
+                "id": 6,
+                "uuid": "U1",
+                "form_submission_id": 1,
+                "sender_type": "submitter",
+                "sender_id": 1,
+                "field_id": 9,
+                "value": {
+                    "value": "1983-04-05"
+                },
+                "status": "final"
+            },
+            {
+                "id": 7,
+                "uuid": "U1",
+                "form_submission_id": 1,
+                "sender_type": "submitter",
+                "sender_id": 1,
+                "field_id": 5,
+                "value": {
+                    "value": "person"
+                },
+                "status": "final"
+            },
+            {
+                "id": 8,
+                "uuid": "U1",
+                "form_submission_id": 1,
+                "sender_type": "submitter",
+                "sender_id": 1,
+                "field_id": 7,
+                "value": {
+                    "value": "Acme"
+                },
+                "status": "final"
+            },
+            {
+                "id": 9,
+                "uuid": "U1",
+                "form_submission_id": 1,
+                "sender_type": "submitter",
+                "sender_id": 1,
+                "field_id": 10,
+                "value": {
+                    "value": null
+                },
+                "status": "final"
+            },
+            {
+                "id": 10,
+                "uuid": "U1",
+                "form_submission_id": 1,
+                "sender_type": "submitter",
+                "sender_id": 1,
+                "field_id": 6,
+                "value": {
+                    "value": null
+                },
+                "status": "final"
+            },
+            {
+                "id": 21,
+                "uuid": "U2",
+                "form_submission_id": 2,
+                "sender_type": "submitter",
+                "sender_id": 1,
+                "field_id": 4,
+                "value": {
+                    "value": null
+                },
+                "status": "final"
+            },
+            {
+                "id": 22,
+                "uuid": "U2",
+                "form_submission_id": 2,
+                "sender_type": "submitter",
+                "sender_id": 1,
+                "field_id": 2,
+                "value": {
+                    "value": "bo@example.com"
+                },
+                "status": "final"
+            },
+            {
+                "id": 23,
+                "uuid": "U2",
+                "form_submission_id": 2,
+                "sender_type": "submitter",
+                "sender_id": 1,
+                "field_id": 1,
+                "value": {
+                    "value": "Bo"
+                },
+                "status": "final"
+            },
+            {
+                "id": 24,
+                "uuid": "U2",
+                "form_submission_id": 2,
+                "sender_type": "submitter",
+                "sender_id": 1,
+                "field_id": 3,
+                "value": {
+                    "value": null
+                },
+                "status": "final"
+            },
+            {
+                "id": 25,
+                "uuid": "U2",
+                "form_submission_id": 2,
+                "sender_type": "submitter",
+                "sender_id": 1,
+                "field_id": 8,
+                "value": {
+                    "value": null
+                },
+                "status": "final"
+            },
+            {
+                "id": 26,
+                "uuid": "U2",
+                "form_submission_id": 2,
+                "sender_type": "submitter",
+                "sender_id": 1,
+                "field_id": 9,
+                "value": {
+                    "value": null
+                },
+                "status": "final"
+            },
+            {
+                "id": 27,
+                "uuid": "U2",
+                "form_submission_id": 2,
+                "sender_type": "submitter",
+                "sender_id": 1,
+                "field_id": 5,
+                "value": {
+                    "value": "business"
+                },
+                "status": "final"
+            },
+            {
+                "id": 28,
+                "uuid": "U2",
+                "form_submission_id": 2,
+                "sender_type": "submitter",
+                "sender_id": 1,
+                "field_id": 7,
+                "value": {
+                    "value": null
+                },
+                "status": "final"
+            },
+            {
+                "id": 29,
+                "uuid": "U2",
+                "form_submission_id": 2,
+                "sender_type": "submitter",
+                "sender_id": 1,
+                "field_id": 10,
+                "value": {
+                    "value": null
+                },
+                "status": "final"
+            },
+            {
+                "id": 30,
+                "uuid": "U2",
+                "form_submission_id": 2,
+                "sender_type": "submitter",
+                "sender_id": 1,
+                "field_id": 6,
+                "value": {
+                    "value": "CZ9"
+                },
+                "status": "final"
+            },
+            {
+                "id": 31,
+                "uuid": "U3",
+                "form_submission_id": 3,
+                "sender_type": null,
+                "sender_id": null,
+                "field_id": 1,
+                "value": {
+                    "value": "Imported"
+                },
+                "status": null
+            }
+        ],
+        "form_submissions": [
+            {
+                "id": 1,
+                "uuid": "U1",
+                "sender_type": "submitter",
+                "sender_id": 1,
+                "status": "final"
+            },
+            {
+                "id": 2,
+                "uuid": "U2",
+                "sender_type": "submitter",
+                "sender_id": 1,
+                "status": "final"
+            },
+            {
+                "id": 3,
+                "uuid": "U3",
+                "sender_type": null,
+                "sender_id": null,
+                "status": "final"
+            }
+        ]
+    },
+    "resource": {
+        "key": "contact",
+        "name": "Contact us",
+        "expires_at": "2099-01-02 03:04:05",
+        "is_public": true,
+        "groups": [
+            {
+                "key": "about",
+                "name": "About you",
+                "order": 0,
+                "fields": [
+                    {
+                        "key": "name",
+                        "name": "Name",
+                        "help": "Your full name",
+                        "type": "text",
+                        "autofill": {
+                            "enabled": true,
+                            "value": "Name Autofill"
+                        },
+                        "options": {
+                            "has_options": false,
+                            "values": null
+                        },
+                        "validations": {
+                            "has_validations": true,
+                            "validations": [
+                                "required",
+                                "max:50"
+                            ]
+                        },
+                        "order": 0
+                    },
+                    {
+                        "key": "email",
+                        "name": "Email",
+                        "help": null,
+                        "type": "email",
+                        "autofill": {
+                            "enabled": false,
+                            "value": null
+                        },
+                        "options": {
+                            "has_options": false,
+                            "values": null
+                        },
+                        "validations": {
+                            "has_validations": true,
+                            "validations": [
+                                "required",
+                                "email"
+                            ]
+                        },
+                        "order": 1
+                    },
+                    {
+                        "key": "size",
+                        "name": "Size",
+                        "help": null,
+                        "type": "select",
+                        "autofill": {
+                            "enabled": false,
+                            "value": null
+                        },
+                        "options": {
+                            "has_options": true,
+                            "values": {
+                                "sm": "Small",
+                                "md": "Medium",
+                                "lg": "Large",
+                                "10": "Ten"
+                            }
+                        },
+                        "validations": {
+                            "has_validations": false,
+                            "validations": null
+                        },
+                        "order": 2
+                    },
+                    {
+                        "key": "age",
+                        "name": "Age",
+                        "help": null,
+                        "type": "number",
+                        "autofill": {
+                            "enabled": true,
+                            "value": "30"
+                        },
+                        "options": {
+                            "has_options": false,
+                            "values": null
+                        },
+                        "validations": {
+                            "has_validations": false,
+                            "validations": null
+                        },
+                        "order": 3
+                    }
+                ]
+            },
+            {
+                "key": "more",
+                "name": "More",
+                "order": 5,
+                "fields": [
+                    {
+                        "key": "kind",
+                        "name": "Kind",
+                        "help": null,
+                        "type": "text",
+                        "autofill": {
+                            "enabled": false,
+                            "value": null
+                        },
+                        "options": {
+                            "has_options": false,
+                            "values": null
+                        },
+                        "validations": {
+                            "has_validations": false,
+                            "validations": null
+                        },
+                        "order": 0
+                    },
+                    {
+                        "key": "vat",
+                        "name": "VAT",
+                        "help": null,
+                        "type": "text",
+                        "autofill": {
+                            "enabled": false,
+                            "value": null
+                        },
+                        "options": {
+                            "has_options": false,
+                            "values": null
+                        },
+                        "validations": {
+                            "has_validations": true,
+                            "validations": [
+                                "required"
+                            ]
+                        },
+                        "order": 0
+                    },
+                    {
+                        "key": "name",
+                        "name": "Company",
+                        "help": null,
+                        "type": "text",
+                        "autofill": {
+                            "enabled": false,
+                            "value": null
+                        },
+                        "options": {
+                            "has_options": false,
+                            "values": null
+                        },
+                        "validations": {
+                            "has_validations": false,
+                            "validations": null
+                        },
+                        "order": 2
+                    },
+                    {
+                        "key": "agree",
+                        "name": "Agree",
+                        "help": null,
+                        "type": "checkbox",
+                        "autofill": {
+                            "enabled": false,
+                            "value": null
+                        },
+                        "options": {
+                            "has_options": false,
+                            "values": null
+                        },
+                        "validations": {
+                            "has_validations": false,
+                            "validations": null
+                        },
+                        "order": 3
+                    },
+                    {
+                        "key": "born",
+                        "name": "Born",
+                        "help": null,
+                        "type": "date",
+                        "autofill": {
+                            "enabled": false,
+                            "value": null
+                        },
+                        "options": {
+                            "has_options": false,
+                            "values": null
+                        },
+                        "validations": {
+                            "has_validations": false,
+                            "validations": null
+                        },
+                        "order": 4
+                    },
+                    {
+                        "key": "note",
+                        "name": "Note",
+                        "help": null,
+                        "type": "textarea",
+                        "autofill": {
+                            "enabled": false,
+                            "value": null
+                        },
+                        "options": {
+                            "has_options": false,
+                            "values": null
+                        },
+                        "validations": {
+                            "has_validations": false,
+                            "validations": null
+                        },
+                        "order": 5
+                    }
+                ]
+            }
+        ]
+    },
+    "resource_without_groups": {
+        "key": "contact",
+        "name": "Contact us",
+        "expires_at": "2099-01-02 03:04:05",
+        "is_public": true
+    },
+    "errors": {
+        "contact.about.email": [
+            "Check your Email."
+        ],
+        "contact.about.name": [
+            "The Name field is required."
+        ],
+        "contact.more.vat": [
+            "The VAT field is required."
+        ]
+    },
+    "submitted": {
+        "uuid": "U1",
+        "field_count": 10
+    },
+    "drafted": {
+        "uuid": "U2",
+        "resumed": "U2",
+        "field_count": 10
+    },
+    "finalized": {
+        "uuid": "U2"
+    },
+    "assembled": [
+        {
+            "uuid": "U1",
+            "values": {
+                "about.name": [
+                    "string",
+                    "Ann"
+                ],
+                "email": [
+                    "string",
+                    "ann@example.com"
+                ],
+                "size": [
+                    "string",
+                    "md"
+                ],
+                "age": [
+                    "int",
+                    41
+                ],
+                "kind": [
+                    "string",
+                    "person"
+                ],
+                "vat": [
+                    "null",
+                    null
+                ],
+                "more.name": [
+                    "string",
+                    "Acme"
+                ],
+                "agree": [
+                    "bool",
+                    true
+                ],
+                "born": [
+                    "datetime",
+                    "1983-04-05T00:00:00+00:00"
+                ],
+                "note": [
+                    "null",
+                    null
+                ]
+            },
+            "sender": 1
+        },
+        {
+            "uuid": "U2",
+            "values": {
+                "about.name": [
+                    "string",
+                    "Bo"
+                ],
+                "email": [
+                    "string",
+                    "bo@example.com"
+                ],
+                "size": [
+                    "null",
+                    null
+                ],
+                "age": [
+                    "null",
+                    null
+                ],
+                "kind": [
+                    "string",
+                    "business"
+                ],
+                "vat": [
+                    "string",
+                    "CZ9"
+                ],
+                "more.name": [
+                    "null",
+                    null
+                ],
+                "agree": [
+                    "null",
+                    null
+                ],
+                "born": [
+                    "null",
+                    null
+                ],
+                "note": [
+                    "null",
+                    null
+                ]
+            },
+            "sender": 1
+        },
+        {
+            "uuid": "U3",
+            "values": {
+                "about.name": [
+                    "string",
+                    "Imported"
+                ]
+            },
+            "sender": null
+        }
+    ],
+    "assembled_with_drafts_for_sender": [
+        {
+            "uuid": "U1",
+            "values": {
+                "about.name": [
+                    "string",
+                    "Ann"
+                ],
+                "email": [
+                    "string",
+                    "ann@example.com"
+                ],
+                "size": [
+                    "string",
+                    "md"
+                ],
+                "age": [
+                    "int",
+                    41
+                ],
+                "kind": [
+                    "string",
+                    "person"
+                ],
+                "vat": [
+                    "null",
+                    null
+                ],
+                "more.name": [
+                    "string",
+                    "Acme"
+                ],
+                "agree": [
+                    "bool",
+                    true
+                ],
+                "born": [
+                    "datetime",
+                    "1983-04-05T00:00:00+00:00"
+                ],
+                "note": [
+                    "null",
+                    null
+                ]
+            },
+            "sender": 1
+        },
+        {
+            "uuid": "U2",
+            "values": {
+                "about.name": [
+                    "string",
+                    "Bo"
+                ],
+                "email": [
+                    "string",
+                    "bo@example.com"
+                ],
+                "size": [
+                    "null",
+                    null
+                ],
+                "age": [
+                    "null",
+                    null
+                ],
+                "kind": [
+                    "string",
+                    "business"
+                ],
+                "vat": [
+                    "string",
+                    "CZ9"
+                ],
+                "more.name": [
+                    "null",
+                    null
+                ],
+                "agree": [
+                    "null",
+                    null
+                ],
+                "born": [
+                    "null",
+                    null
+                ],
+                "note": [
+                    "null",
+                    null
+                ]
+            },
+            "sender": 1
+        }
+    ],
+    "statuses": [
+        {
+            "uuid": "U1",
+            "status": "approved"
+        },
+        {
+            "uuid": "U2",
+            "status": "rejected"
+        },
+        {
+            "uuid": "U3",
+            "status": "final"
+        }
+    ],
+    "approved": 1,
+    "rejected": 1,
+    "trashed_token_is_id": true,
+    "events": [
+        {
+            "event": "FormCreated",
+            "form": "contact"
+        },
+        {
+            "event": "GroupCreated",
+            "group": "about"
+        },
+        {
+            "event": "FieldCreated",
+            "field": "name"
+        },
+        {
+            "event": "FieldCreated",
+            "field": "email"
+        },
+        {
+            "event": "FieldCreated",
+            "field": "size"
+        },
+        {
+            "event": "FieldCreated",
+            "field": "age"
+        },
+        {
+            "event": "GroupCreated",
+            "group": "more"
+        },
+        {
+            "event": "FieldCreated",
+            "field": "kind"
+        },
+        {
+            "event": "FieldCreated",
+            "field": "vat"
+        },
+        {
+            "event": "FieldCreated",
+            "field": "name"
+        },
+        {
+            "event": "FieldCreated",
+            "field": "agree"
+        },
+        {
+            "event": "FieldCreated",
+            "field": "born"
+        },
+        {
+            "event": "FormUpdated",
+            "form": "contact"
+        },
+        {
+            "event": "FieldUpdated",
+            "field": "name"
+        },
+        {
+            "event": "FieldCreated",
+            "field": "note"
+        },
+        {
+            "event": "FormSubmitted",
+            "form": "contact",
+            "fields": 10
+        },
+        {
+            "event": "FormSubmitted",
+            "form": "contact",
+            "fields": 10
+        },
+        {
+            "event": "SubmissionStatusChanged",
+            "from": "final",
+            "to": "pending"
+        },
+        {
+            "event": "SubmissionStatusChanged",
+            "from": "pending",
+            "to": "approved"
+        },
+        {
+            "event": "SubmissionApproved",
+            "status": "approved"
+        },
+        {
+            "event": "SubmissionStatusChanged",
+            "from": "final",
+            "to": "pending"
+        },
+        {
+            "event": "SubmissionStatusChanged",
+            "from": "pending",
+            "to": "rejected"
+        },
+        {
+            "event": "SubmissionRejected",
+            "actor": 1
+        },
+        {
+            "event": "FormDeleted",
+            "form": "contact"
+        },
+        {
+            "event": "FormCreated",
+            "form": "contact"
+        }
+    ],
+    "messages": {
+        "en": {
+            "form_not_found": "No form found for key [missing].",
+            "submission_closed": "Form [closed] is not accepting submissions.",
+            "draft_not_found": "No draft submission found for UUID [not-a-uuid].",
+            "submission_not_found": "No submission found for UUID [0193e6a4-0000-7000-8000-00000000ffff].",
+            "unresolvable_field": "No resolver registered for field type [odd].",
+            "reviews_disabled": "Submission reviews are disabled. Enable forms.approvals.enabled to route submissions through the approvals engine.",
+            "submission_not_reviewable": "Submission [0193e6a4-0000-7000-8000-0000000000aa] cannot be reviewed while it is a draft.",
+            "submission_review_without_reviewers": "Submission [U1] cannot be reviewed without naming its reviewers: pass them to requiring().",
+            "invalid_field_value": "The Age field must be a valid integer."
+        },
+        "sk": {
+            "form_not_found": "Pre kľúč [missing] sa nenašiel žiadny formulár.",
+            "submission_closed": "Formulár [closed] neprijíma odpovede.",
+            "draft_not_found": "Koncept odpovede s UUID [not-a-uuid] sa nenašiel.",
+            "submission_not_found": "Odpoveď s UUID [0193e6a4-0000-7000-8000-00000000ffff] sa nenašla.",
+            "unresolvable_field": "Pre typ poľa [odd] nie je zaregistrovaný žiadny resolver.",
+            "reviews_disabled": "Schvaľovanie odpovedí je vypnuté. Zapnite forms.approvals.enabled, aby odpovede prechádzali schvaľovacím procesom.",
+            "submission_not_reviewable": "Odpoveď [0193e6a4-0000-7000-8000-0000000000aa] nie je možné odoslať na schválenie, kým je konceptom.",
+            "submission_review_without_reviewers": "Odpoveď [U1] nie je možné odoslať na schválenie bez určenia schvaľovateľov: odovzdajte ich metóde requiring().",
+            "invalid_field_value": "Pole Age musí obsahovať celé číslo."
+        }
+    }
+}

@@ -1,0 +1,2563 @@
+{
+    "cases": [
+        {
+            "name": "required missing",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "required"
+                    ]
+                }
+            ],
+            "payload": [],
+            "errors": {
+                "f.g1.a": [
+                    "The A field is required."
+                ]
+            }
+        },
+        {
+            "name": "required empty string",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "required"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": ""
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field is required."
+                ]
+            }
+        },
+        {
+            "name": "required whitespace",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "required"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "   "
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field is required."
+                ]
+            }
+        },
+        {
+            "name": "required null",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "required"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": null
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field is required."
+                ]
+            }
+        },
+        {
+            "name": "required empty list",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "required"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": []
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field is required."
+                ]
+            }
+        },
+        {
+            "name": "required filled",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "required"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "x"
+                    }
+                }
+            },
+            "validated": {
+                "f": {
+                    "g1": {
+                        "a": "x"
+                    }
+                }
+            }
+        },
+        {
+            "name": "no rules is not validated",
+            "fields": [
+                {
+                    "key": "a"
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "x"
+                    }
+                }
+            },
+            "validated": []
+        },
+        {
+            "name": "pipe string rule",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "required|email"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "nope"
+                    }
+                }
+            },
+            "unsupported": true
+        },
+        {
+            "name": "email",
+            "fields": [
+                {
+                    "key": "a",
+                    "name": "Email address",
+                    "validations": [
+                        "required",
+                        "email"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "not-an-email"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The Email address field must be a valid email address."
+                ]
+            }
+        },
+        {
+            "name": "email ok",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "email"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "ann@example.com"
+                    }
+                }
+            },
+            "validated": {
+                "f": {
+                    "g1": {
+                        "a": "ann@example.com"
+                    }
+                }
+            }
+        },
+        {
+            "name": "nullable null",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "nullable",
+                        "email"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": null
+                    }
+                }
+            },
+            "validated": {
+                "f": {
+                    "g1": {
+                        "a": null
+                    }
+                }
+            }
+        },
+        {
+            "name": "null without nullable",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "email"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": null
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be a valid email address."
+                ]
+            }
+        },
+        {
+            "name": "missing optional",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "email",
+                        "max:5"
+                    ]
+                }
+            ],
+            "payload": [],
+            "validated": []
+        },
+        {
+            "name": "empty string optional",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "email"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": ""
+                    }
+                }
+            },
+            "validated": {
+                "f": {
+                    "g1": {
+                        "a": ""
+                    }
+                }
+            }
+        },
+        {
+            "name": "sometimes",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "sometimes",
+                        "required"
+                    ]
+                }
+            ],
+            "payload": [],
+            "validated": []
+        },
+        {
+            "name": "sometimes present",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "sometimes",
+                        "required"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": ""
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field is required."
+                ]
+            }
+        },
+        {
+            "name": "string max",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "string",
+                        "max:5"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "toolong"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must not be greater than 5 characters."
+                ]
+            }
+        },
+        {
+            "name": "string min multibyte",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "min:3"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "čšž"
+                    }
+                }
+            },
+            "validated": {
+                "f": {
+                    "g1": {
+                        "a": "čšž"
+                    }
+                }
+            }
+        },
+        {
+            "name": "string min fails",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "min:4"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "čšž"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be at least 4 characters."
+                ]
+            }
+        },
+        {
+            "name": "numeric max",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "numeric",
+                        "max:10"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "11"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must not be greater than 10."
+                ]
+            }
+        },
+        {
+            "name": "numeric max ok",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "numeric",
+                        "max:10"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "9.5"
+                    }
+                }
+            },
+            "validated": {
+                "f": {
+                    "g1": {
+                        "a": "9.5"
+                    }
+                }
+            }
+        },
+        {
+            "name": "integer min",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "integer",
+                        "min:18"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": 17
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be at least 18."
+                ]
+            }
+        },
+        {
+            "name": "numeric rule non numeric value",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "numeric",
+                        "max:3"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "abcd"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be a number.",
+                    "The A field must not be greater than 3."
+                ]
+            }
+        },
+        {
+            "name": "size string",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "size:3"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "ab"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be 3 characters."
+                ]
+            }
+        },
+        {
+            "name": "size numeric",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "integer",
+                        "size:3"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "4"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be 3."
+                ]
+            }
+        },
+        {
+            "name": "between string",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "between:2,4"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "abcde"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be between 2 and 4 characters."
+                ]
+            }
+        },
+        {
+            "name": "between numeric",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "numeric",
+                        "between:1,5"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": 6
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be between 1 and 5."
+                ]
+            }
+        },
+        {
+            "name": "array max items",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "multiselect",
+                    "validations": [
+                        "array",
+                        "max:2"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": [
+                            "x",
+                            "y",
+                            "z"
+                        ]
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must not have more than 2 items."
+                ]
+            }
+        },
+        {
+            "name": "array min items",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "array",
+                        "min:2"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": [
+                            "x"
+                        ]
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must have at least 2 items."
+                ]
+            }
+        },
+        {
+            "name": "array size",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "array",
+                        "size:2"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": [
+                            "x"
+                        ]
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must contain 2 items."
+                ]
+            }
+        },
+        {
+            "name": "array between",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "array",
+                        "between:2,3"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": [
+                            "x"
+                        ]
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must have between 2 and 3 items."
+                ]
+            }
+        },
+        {
+            "name": "string rule on number",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "string"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": 5
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be a string."
+                ]
+            }
+        },
+        {
+            "name": "integer rule",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "integer"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "1.5"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be an integer."
+                ]
+            }
+        },
+        {
+            "name": "integer rule leading zero",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "integer"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "05"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be an integer."
+                ]
+            }
+        },
+        {
+            "name": "integer rule ok",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "integer"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "-12"
+                    }
+                }
+            },
+            "validated": {
+                "f": {
+                    "g1": {
+                        "a": "-12"
+                    }
+                }
+            }
+        },
+        {
+            "name": "numeric rule",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "numeric"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "1e3x"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be a number."
+                ]
+            }
+        },
+        {
+            "name": "numeric rule ok",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "numeric"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": " 1e3"
+                    }
+                }
+            },
+            "validated": {
+                "f": {
+                    "g1": {
+                        "a": " 1e3"
+                    }
+                }
+            }
+        },
+        {
+            "name": "boolean rule",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "boolean"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "yes"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be true or false."
+                ]
+            }
+        },
+        {
+            "name": "boolean rule ok",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "boolean"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "0"
+                    }
+                }
+            },
+            "validated": {
+                "f": {
+                    "g1": {
+                        "a": "0"
+                    }
+                }
+            }
+        },
+        {
+            "name": "array rule",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "array"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "x"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be an array."
+                ]
+            }
+        },
+        {
+            "name": "list rule",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "list"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": {
+                            "k": "x"
+                        }
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be a list."
+                ]
+            }
+        },
+        {
+            "name": "in",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "in:sm,md,lg"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "xl"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The selected A is invalid."
+                ]
+            }
+        },
+        {
+            "name": "in loose number",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "in:1,2"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": 2
+                    }
+                }
+            },
+            "validated": {
+                "f": {
+                    "g1": {
+                        "a": 2
+                    }
+                }
+            }
+        },
+        {
+            "name": "in array",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "array",
+                        "in:a,b"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": [
+                            "a",
+                            "c"
+                        ]
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The selected A is invalid."
+                ]
+            }
+        },
+        {
+            "name": "not in",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "not_in:admin,root"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "root"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The selected A is invalid."
+                ]
+            }
+        },
+        {
+            "name": "digits",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "digits:4"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "123"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be 4 digits."
+                ]
+            }
+        },
+        {
+            "name": "digits between",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "digits_between:2,3"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "1234"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be between 2 and 3 digits."
+                ]
+            }
+        },
+        {
+            "name": "regex with pipe",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "regex:/^(sm|md)$/"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "lg"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field format is invalid."
+                ]
+            }
+        },
+        {
+            "name": "regex ok",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "regex:/^(sm|md)$/"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "md"
+                    }
+                }
+            },
+            "validated": {
+                "f": {
+                    "g1": {
+                        "a": "md"
+                    }
+                }
+            }
+        },
+        {
+            "name": "not regex",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "not_regex:/[0-9]/"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "a1"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field format is invalid."
+                ]
+            }
+        },
+        {
+            "name": "alpha dash",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "alpha_dash"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "a b"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must only contain letters, numbers, dashes, and underscores."
+                ]
+            }
+        },
+        {
+            "name": "alpha num",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "alpha_num"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "a-1"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must only contain letters and numbers."
+                ]
+            }
+        },
+        {
+            "name": "url",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "url"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "not a url"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be a valid URL."
+                ]
+            }
+        },
+        {
+            "name": "uuid",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "uuid"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "nope"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be a valid UUID."
+                ]
+            }
+        },
+        {
+            "name": "starts with",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "starts_with:+421,+420"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "0905"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must start with one of the following: +421, +420."
+                ]
+            }
+        },
+        {
+            "name": "ends with",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "ends_with:.sk"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "x.cz"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must end with one of the following: .sk."
+                ]
+            }
+        },
+        {
+            "name": "lowercase",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "lowercase"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "Abc"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be lowercase."
+                ]
+            }
+        },
+        {
+            "name": "accepted",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "accepted"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "no"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be accepted."
+                ]
+            }
+        },
+        {
+            "name": "accepted ok",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "accepted"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "on"
+                    }
+                }
+            },
+            "validated": {
+                "f": {
+                    "g1": {
+                        "a": "on"
+                    }
+                }
+            }
+        },
+        {
+            "name": "date",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "date"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "not-a-date"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be a valid date."
+                ]
+            }
+        },
+        {
+            "name": "date ok",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "date"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "2024-02-29"
+                    }
+                }
+            },
+            "validated": {
+                "f": {
+                    "g1": {
+                        "a": "2024-02-29"
+                    }
+                }
+            }
+        },
+        {
+            "name": "date format",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "date_format:Y-m-d"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "29.02.2024"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must match the format Y-m-d."
+                ]
+            }
+        },
+        {
+            "name": "after date",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "date",
+                        "after:2024-01-01"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "2023-12-31"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be a date after 2024-01-01."
+                ]
+            }
+        },
+        {
+            "name": "before or equal date",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "before_or_equal:2024-01-01"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "2024-01-02"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be a date before or equal to 2024-01-01."
+                ]
+            }
+        },
+        {
+            "name": "after field",
+            "fields": [
+                {
+                    "key": "start",
+                    "name": "Arrival",
+                    "validations": [
+                        "date"
+                    ]
+                },
+                {
+                    "key": "end",
+                    "name": "Departure",
+                    "validations": [
+                        "date",
+                        "after:f.g1.start"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "start": "2024-05-02",
+                        "end": "2024-05-01"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.end": [
+                    "The Departure field must be a date after Arrival."
+                ]
+            }
+        },
+        {
+            "name": "same field",
+            "fields": [
+                {
+                    "key": "p",
+                    "name": "Password",
+                    "validations": [
+                        "required"
+                    ]
+                },
+                {
+                    "key": "r",
+                    "name": "Repeat",
+                    "validations": [
+                        "same:f.g1.p"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "p": "a",
+                        "r": "b"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.r": [
+                    "The Repeat field must match Password."
+                ]
+            }
+        },
+        {
+            "name": "different field unlabelled",
+            "fields": [
+                {
+                    "key": "p"
+                },
+                {
+                    "key": "r",
+                    "validations": [
+                        "different:f.g1.p"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "p": "a",
+                        "r": "a"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.r": [
+                    "The R field and f.g1.p must be different."
+                ]
+            }
+        },
+        {
+            "name": "confirmed",
+            "fields": [
+                {
+                    "key": "pass",
+                    "name": "Password",
+                    "validations": [
+                        "confirmed"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "pass": "a",
+                        "pass_confirmation": "b"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.pass": [
+                    "The Password field confirmation does not match."
+                ]
+            }
+        },
+        {
+            "name": "confirmed ok",
+            "fields": [
+                {
+                    "key": "pass",
+                    "validations": [
+                        "confirmed"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "pass": "a",
+                        "pass_confirmation": "a"
+                    }
+                }
+            },
+            "validated": {
+                "f": {
+                    "g1": {
+                        "pass": "a"
+                    }
+                }
+            }
+        },
+        {
+            "name": "required if",
+            "fields": [
+                {
+                    "key": "kind",
+                    "name": "Kind",
+                    "validations": [
+                        "required"
+                    ]
+                },
+                {
+                    "key": "vat",
+                    "name": "VAT",
+                    "validations": [
+                        "required_if:f.g1.kind,business"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "kind": "business"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.vat": [
+                    "The VAT field is required when Kind is business."
+                ]
+            }
+        },
+        {
+            "name": "required if other group",
+            "fields": [
+                {
+                    "key": "kind",
+                    "group": "g1"
+                },
+                {
+                    "key": "vat",
+                    "name": "VAT",
+                    "group": "g2",
+                    "validations": [
+                        "required_if:f.g1.kind,business"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "kind": "business"
+                    }
+                }
+            },
+            "errors": {
+                "f.g2.vat": [
+                    "The VAT field is required when f.g1.kind is business."
+                ]
+            }
+        },
+        {
+            "name": "required with",
+            "fields": [
+                {
+                    "key": "phone",
+                    "name": "Phone"
+                },
+                {
+                    "key": "prefix",
+                    "name": "Prefix",
+                    "validations": [
+                        "required_with:f.g1.phone"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "phone": "123"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.prefix": [
+                    "The Prefix field is required when f.g1.phone is present."
+                ]
+            }
+        },
+        {
+            "name": "required without",
+            "fields": [
+                {
+                    "key": "email",
+                    "name": "Email"
+                },
+                {
+                    "key": "phone",
+                    "name": "Phone",
+                    "validations": [
+                        "required_without:f.g1.email"
+                    ]
+                }
+            ],
+            "payload": [],
+            "errors": {
+                "f.g1.phone": [
+                    "The Phone field is required when f.g1.email is not present."
+                ]
+            }
+        },
+        {
+            "name": "required unless",
+            "fields": [
+                {
+                    "key": "kind",
+                    "name": "Kind"
+                },
+                {
+                    "key": "id",
+                    "name": "ID",
+                    "validations": [
+                        "required_unless:f.g1.kind,person"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "kind": "company"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.id": [
+                    "The ID field is required unless f.g1.kind is in person."
+                ]
+            }
+        },
+        {
+            "name": "gt field",
+            "fields": [
+                {
+                    "key": "min",
+                    "name": "Minimum",
+                    "validations": [
+                        "integer"
+                    ]
+                },
+                {
+                    "key": "max",
+                    "name": "Maximum",
+                    "validations": [
+                        "integer",
+                        "gt:f.g1.min"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "min": 5,
+                        "max": 3
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.max": [
+                    "The Maximum field must be greater than 5."
+                ]
+            }
+        },
+        {
+            "name": "bail",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "bail",
+                        "email",
+                        "min:20"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "x"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be a valid email address."
+                ]
+            }
+        },
+        {
+            "name": "no bail",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "email",
+                        "min:20"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "x"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be a valid email address.",
+                    "The A field must be at least 20 characters."
+                ]
+            }
+        },
+        {
+            "name": "custom messages",
+            "fields": [
+                {
+                    "key": "a",
+                    "name": "Name",
+                    "validations": [
+                        "required",
+                        "max:3"
+                    ],
+                    "messages": {
+                        "required": "Tell us your :attribute.",
+                        "max": "At most :max, please."
+                    }
+                }
+            ],
+            "payload": [],
+            "errors": {
+                "f.g1.a": [
+                    "Tell us your Name."
+                ]
+            }
+        },
+        {
+            "name": "custom max message",
+            "fields": [
+                {
+                    "key": "a",
+                    "name": "Name",
+                    "validations": [
+                        "required",
+                        "max:3"
+                    ],
+                    "messages": {
+                        "required": "Tell us your :attribute.",
+                        "max": "At most :max, please."
+                    }
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "abcd"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "At most 3, please."
+                ]
+            }
+        },
+        {
+            "name": "two fields two groups",
+            "fields": [
+                {
+                    "key": "a",
+                    "group": "g1",
+                    "validations": [
+                        "required"
+                    ]
+                },
+                {
+                    "key": "a",
+                    "group": "g2",
+                    "validations": [
+                        "required"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "x"
+                    }
+                }
+            },
+            "errors": {
+                "f.g2.a": [
+                    "The A field is required."
+                ]
+            }
+        },
+        {
+            "name": "validated output",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "required"
+                    ]
+                },
+                {
+                    "key": "b",
+                    "validations": [
+                        "nullable"
+                    ]
+                },
+                {
+                    "key": "c"
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "x",
+                        "b": null,
+                        "c": "y",
+                        "d": "z"
+                    }
+                }
+            },
+            "validated": {
+                "f": {
+                    "g1": {
+                        "a": "x",
+                        "b": null
+                    }
+                }
+            }
+        },
+        {
+            "name": "hidden field skipped",
+            "fields": [
+                {
+                    "key": "country"
+                },
+                {
+                    "key": "state",
+                    "validations": [
+                        "required"
+                    ],
+                    "conditions": [
+                        {
+                            "field": "country",
+                            "operator": "=",
+                            "value": "US"
+                        }
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "country": "CZ"
+                    }
+                }
+            },
+            "validated": []
+        },
+        {
+            "name": "shown field enforced",
+            "fields": [
+                {
+                    "key": "country"
+                },
+                {
+                    "key": "state",
+                    "name": "State",
+                    "validations": [
+                        "required"
+                    ],
+                    "conditions": [
+                        {
+                            "field": "country",
+                            "operator": "=",
+                            "value": "US"
+                        }
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "country": "US"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.state": [
+                    "The State field is required."
+                ]
+            }
+        },
+        {
+            "name": "condition across groups",
+            "fields": [
+                {
+                    "key": "plan",
+                    "group": "g1"
+                },
+                {
+                    "key": "seats",
+                    "name": "Seats",
+                    "group": "g2",
+                    "validations": [
+                        "required"
+                    ],
+                    "conditions": [
+                        {
+                            "field": "plan",
+                            "operator": "in",
+                            "value": [
+                                "team",
+                                "business"
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "plan": "team"
+                    }
+                }
+            },
+            "errors": {
+                "f.g2.seats": [
+                    "The Seats field is required."
+                ]
+            }
+        },
+        {
+            "name": "type number",
+            "fields": [
+                {
+                    "key": "a",
+                    "name": "Age",
+                    "type": "number"
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "abc"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The Age field must be a valid integer."
+                ]
+            }
+        },
+        {
+            "name": "type number decimal",
+            "fields": [
+                {
+                    "key": "a",
+                    "name": "Age",
+                    "type": "number"
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "1.5"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The Age field must be a valid integer."
+                ]
+            }
+        },
+        {
+            "name": "type number ok",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "number"
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "42"
+                    }
+                }
+            },
+            "validated": []
+        },
+        {
+            "name": "type float",
+            "fields": [
+                {
+                    "key": "a",
+                    "name": "Price",
+                    "type": "decimal"
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "1,5"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The Price field must be a valid number."
+                ]
+            }
+        },
+        {
+            "name": "type checkbox",
+            "fields": [
+                {
+                    "key": "a",
+                    "name": "Agree",
+                    "type": "checkbox"
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "yes"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The Agree field must be a valid yes/no value."
+                ]
+            }
+        },
+        {
+            "name": "type date",
+            "fields": [
+                {
+                    "key": "a",
+                    "name": "Born",
+                    "type": "date"
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "someday"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The Born field must be a valid date."
+                ]
+            }
+        },
+        {
+            "name": "type multiselect",
+            "fields": [
+                {
+                    "key": "a",
+                    "name": "Tags",
+                    "type": "multiselect"
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "x"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The Tags field must be a valid list."
+                ]
+            }
+        },
+        {
+            "name": "type null skipped",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "number"
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": null
+                    }
+                }
+            },
+            "validated": []
+        },
+        {
+            "name": "type sk",
+            "locale": "sk",
+            "fields": [
+                {
+                    "key": "a",
+                    "name": "Vek",
+                    "type": "number"
+                },
+                {
+                    "key": "b",
+                    "name": "Súhlas",
+                    "type": "toggle"
+                },
+                {
+                    "key": "c",
+                    "name": "Dátum",
+                    "type": "datetime"
+                },
+                {
+                    "key": "d",
+                    "name": "Štítky",
+                    "type": "tags"
+                },
+                {
+                    "key": "e",
+                    "name": "Cena",
+                    "type": "float"
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "x",
+                        "b": "x",
+                        "c": "x",
+                        "d": "x",
+                        "e": "x"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "Pole Vek musí obsahovať celé číslo."
+                ],
+                "f.g1.b": [
+                    "Pole Súhlas musí obsahovať hodnotu áno alebo nie."
+                ],
+                "f.g1.c": [
+                    "Pole Dátum musí obsahovať platný dátum."
+                ],
+                "f.g1.d": [
+                    "Pole Štítky musí obsahovať zoznam hodnôt."
+                ],
+                "f.g1.e": [
+                    "Pole Cena musí obsahovať číslo."
+                ]
+            }
+        },
+        {
+            "name": "rules before types",
+            "fields": [
+                {
+                    "key": "a",
+                    "name": "Age",
+                    "type": "number",
+                    "validations": [
+                        "required"
+                    ]
+                },
+                {
+                    "key": "b",
+                    "name": "Size",
+                    "type": "number"
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "b": "x"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The Age field is required."
+                ]
+            }
+        },
+        {
+            "name": "file max kilobytes",
+            "fields": [
+                {
+                    "key": "cv",
+                    "name": "CV",
+                    "type": "file",
+                    "validations": [
+                        "file",
+                        "max:1"
+                    ]
+                }
+            ],
+            "uploads": {
+                "f.g1.cv": {
+                    "name": "cv.txt",
+                    "base64": "YWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWE="
+                }
+            },
+            "errors": {
+                "f.g1.cv": [
+                    "The CV field must not be greater than 1 kilobytes."
+                ]
+            }
+        },
+        {
+            "name": "file mimes",
+            "fields": [
+                {
+                    "key": "cv",
+                    "name": "CV",
+                    "type": "file",
+                    "validations": [
+                        "required",
+                        "mimes:pdf"
+                    ]
+                }
+            ],
+            "uploads": {
+                "f.g1.cv": {
+                    "name": "cv.png",
+                    "base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8DwHwAFBQIAX8jx0gAAAABJRU5ErkJggg=="
+                }
+            },
+            "errors": {
+                "f.g1.cv": [
+                    "The CV field must be a file of type: pdf."
+                ]
+            }
+        },
+        {
+            "name": "file mimes ok",
+            "fields": [
+                {
+                    "key": "cv",
+                    "type": "file",
+                    "validations": [
+                        "required",
+                        "mimes:pdf",
+                        "max:10"
+                    ]
+                }
+            ],
+            "uploads": {
+                "f.g1.cv": {
+                    "name": "cv.pdf",
+                    "base64": "JVBERi0xLjQKMSAwIG9iago8PD4+CmVuZG9iagp0cmFpbGVyCjw8Pj4KJSVFT0YK"
+                }
+            },
+            "validated": {
+                "f": {
+                    "g1": {
+                        "cv": {
+                            "upload": "cv.pdf"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "name": "file image",
+            "fields": [
+                {
+                    "key": "photo",
+                    "name": "Photo",
+                    "type": "image",
+                    "validations": [
+                        "image"
+                    ]
+                }
+            ],
+            "uploads": {
+                "f.g1.photo": {
+                    "name": "a.pdf",
+                    "base64": "JVBERi0xLjQKMSAwIG9iago8PD4+CmVuZG9iagp0cmFpbGVyCjw8Pj4KJSVFT0YK"
+                }
+            },
+            "errors": {
+                "f.g1.photo": [
+                    "The Photo field must be an image."
+                ]
+            }
+        },
+        {
+            "name": "file image ok",
+            "fields": [
+                {
+                    "key": "photo",
+                    "type": "image",
+                    "validations": [
+                        "required",
+                        "image",
+                        "mimetypes:image/png"
+                    ]
+                }
+            ],
+            "uploads": {
+                "f.g1.photo": {
+                    "name": "a.png",
+                    "base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8DwHwAFBQIAX8jx0gAAAABJRU5ErkJggg=="
+                }
+            },
+            "validated": {
+                "f": {
+                    "g1": {
+                        "photo": {
+                            "upload": "a.png"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "name": "file required missing",
+            "fields": [
+                {
+                    "key": "cv",
+                    "name": "CV",
+                    "type": "file",
+                    "validations": [
+                        "required",
+                        "file"
+                    ]
+                }
+            ],
+            "payload": [],
+            "errors": {
+                "f.g1.cv": [
+                    "The CV field is required."
+                ]
+            }
+        },
+        {
+            "name": "file rule on text",
+            "fields": [
+                {
+                    "key": "cv",
+                    "name": "CV",
+                    "type": "file",
+                    "validations": [
+                        "file"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "cv": "x"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.cv": [
+                    "The CV field must be a file."
+                ]
+            }
+        },
+        {
+            "name": "file string rule",
+            "fields": [
+                {
+                    "key": "cv",
+                    "name": "CV",
+                    "type": "file",
+                    "validations": [
+                        "string"
+                    ]
+                }
+            ],
+            "uploads": {
+                "f.g1.cv": {
+                    "name": "cv.pdf",
+                    "base64": "JVBERi0xLjQKMSAwIG9iago8PD4+CmVuZG9iagp0cmFpbGVyCjw8Pj4KJSVFT0YK"
+                }
+            },
+            "errors": {
+                "f.g1.cv": [
+                    "The CV field must be a string."
+                ]
+            }
+        },
+        {
+            "name": "unknown rule",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "no_such_rule"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "x"
+                    }
+                }
+            },
+            "unsupported": true
+        }
+    ]
+}

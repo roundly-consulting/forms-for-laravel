@@ -1,0 +1,2515 @@
+{
+    "operators": [
+        {
+            "condition": {
+                "operator": "=",
+                "value": "US"
+            },
+            "input": "US",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": "US"
+            },
+            "input": "us",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": "US"
+            },
+            "input": "CA",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": "US"
+            },
+            "input": "1",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": "US"
+            },
+            "input": 1,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": "US"
+            },
+            "input": "1.0",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": "US"
+            },
+            "input": 0,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": "US"
+            },
+            "input": "0",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": "US"
+            },
+            "input": "",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": "US"
+            },
+            "input": "  ",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": "US"
+            },
+            "input": null,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": "US"
+            },
+            "input": true,
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": "US"
+            },
+            "input": false,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": "US"
+            },
+            "input": [
+                "US"
+            ],
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": "US"
+            },
+            "input": [],
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": "US"
+            },
+            "input": "abc",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": "US"
+            },
+            "input": "(missing)",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": "1"
+            },
+            "input": "US",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": "1"
+            },
+            "input": "us",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": "1"
+            },
+            "input": "CA",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": "1"
+            },
+            "input": "1",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": "1"
+            },
+            "input": 1,
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": "1"
+            },
+            "input": "1.0",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": "1"
+            },
+            "input": 0,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": "1"
+            },
+            "input": "0",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": "1"
+            },
+            "input": "",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": "1"
+            },
+            "input": "  ",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": "1"
+            },
+            "input": null,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": "1"
+            },
+            "input": true,
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": "1"
+            },
+            "input": false,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": "1"
+            },
+            "input": [
+                "US"
+            ],
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": "1"
+            },
+            "input": [],
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": "1"
+            },
+            "input": "abc",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": "1"
+            },
+            "input": "(missing)",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": 1
+            },
+            "input": "US",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": 1
+            },
+            "input": "us",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": 1
+            },
+            "input": "CA",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": 1
+            },
+            "input": "1",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": 1
+            },
+            "input": 1,
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": 1
+            },
+            "input": "1.0",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": 1
+            },
+            "input": 0,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": 1
+            },
+            "input": "0",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": 1
+            },
+            "input": "",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": 1
+            },
+            "input": "  ",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": 1
+            },
+            "input": null,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": 1
+            },
+            "input": true,
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": 1
+            },
+            "input": false,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": 1
+            },
+            "input": [
+                "US"
+            ],
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": 1
+            },
+            "input": [],
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": 1
+            },
+            "input": "abc",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": 1
+            },
+            "input": "(missing)",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": true
+            },
+            "input": "US",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": true
+            },
+            "input": "us",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": true
+            },
+            "input": "CA",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": true
+            },
+            "input": "1",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": true
+            },
+            "input": 1,
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": true
+            },
+            "input": "1.0",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": true
+            },
+            "input": 0,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": true
+            },
+            "input": "0",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": true
+            },
+            "input": "",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": true
+            },
+            "input": "  ",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": true
+            },
+            "input": null,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": true
+            },
+            "input": true,
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": true
+            },
+            "input": false,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": true
+            },
+            "input": [
+                "US"
+            ],
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": true
+            },
+            "input": [],
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": true
+            },
+            "input": "abc",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": true
+            },
+            "input": "(missing)",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": null
+            },
+            "input": "US",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": null
+            },
+            "input": "us",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": null
+            },
+            "input": "CA",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": null
+            },
+            "input": "1",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": null
+            },
+            "input": 1,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": null
+            },
+            "input": "1.0",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": null
+            },
+            "input": 0,
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": null
+            },
+            "input": "0",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": null
+            },
+            "input": "",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": null
+            },
+            "input": "  ",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": null
+            },
+            "input": null,
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": null
+            },
+            "input": true,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": null
+            },
+            "input": false,
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": null
+            },
+            "input": [
+                "US"
+            ],
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": null
+            },
+            "input": [],
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": null
+            },
+            "input": "abc",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "=",
+                "value": null
+            },
+            "input": "(missing)",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "!=",
+                "value": "US"
+            },
+            "input": "US",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "!=",
+                "value": "US"
+            },
+            "input": "us",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "!=",
+                "value": "US"
+            },
+            "input": "CA",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "!=",
+                "value": "US"
+            },
+            "input": "1",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "!=",
+                "value": "US"
+            },
+            "input": 1,
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "!=",
+                "value": "US"
+            },
+            "input": "1.0",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "!=",
+                "value": "US"
+            },
+            "input": 0,
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "!=",
+                "value": "US"
+            },
+            "input": "0",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "!=",
+                "value": "US"
+            },
+            "input": "",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "!=",
+                "value": "US"
+            },
+            "input": "  ",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "!=",
+                "value": "US"
+            },
+            "input": null,
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "!=",
+                "value": "US"
+            },
+            "input": true,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "!=",
+                "value": "US"
+            },
+            "input": false,
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "!=",
+                "value": "US"
+            },
+            "input": [
+                "US"
+            ],
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "!=",
+                "value": "US"
+            },
+            "input": [],
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "!=",
+                "value": "US"
+            },
+            "input": "abc",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "!=",
+                "value": "US"
+            },
+            "input": "(missing)",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "!=",
+                "value": 0
+            },
+            "input": "US",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "!=",
+                "value": 0
+            },
+            "input": "us",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "!=",
+                "value": 0
+            },
+            "input": "CA",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "!=",
+                "value": 0
+            },
+            "input": "1",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "!=",
+                "value": 0
+            },
+            "input": 1,
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "!=",
+                "value": 0
+            },
+            "input": "1.0",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "!=",
+                "value": 0
+            },
+            "input": 0,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "!=",
+                "value": 0
+            },
+            "input": "0",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "!=",
+                "value": 0
+            },
+            "input": "",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "!=",
+                "value": 0
+            },
+            "input": "  ",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "!=",
+                "value": 0
+            },
+            "input": null,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "!=",
+                "value": 0
+            },
+            "input": true,
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "!=",
+                "value": 0
+            },
+            "input": false,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "!=",
+                "value": 0
+            },
+            "input": [
+                "US"
+            ],
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "!=",
+                "value": 0
+            },
+            "input": [],
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "!=",
+                "value": 0
+            },
+            "input": "abc",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "!=",
+                "value": 0
+            },
+            "input": "(missing)",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": [
+                    "US",
+                    "CA"
+                ]
+            },
+            "input": "US",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": [
+                    "US",
+                    "CA"
+                ]
+            },
+            "input": "us",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": [
+                    "US",
+                    "CA"
+                ]
+            },
+            "input": "CA",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": [
+                    "US",
+                    "CA"
+                ]
+            },
+            "input": "1",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": [
+                    "US",
+                    "CA"
+                ]
+            },
+            "input": 1,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": [
+                    "US",
+                    "CA"
+                ]
+            },
+            "input": "1.0",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": [
+                    "US",
+                    "CA"
+                ]
+            },
+            "input": 0,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": [
+                    "US",
+                    "CA"
+                ]
+            },
+            "input": "0",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": [
+                    "US",
+                    "CA"
+                ]
+            },
+            "input": "",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": [
+                    "US",
+                    "CA"
+                ]
+            },
+            "input": "  ",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": [
+                    "US",
+                    "CA"
+                ]
+            },
+            "input": null,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": [
+                    "US",
+                    "CA"
+                ]
+            },
+            "input": true,
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": [
+                    "US",
+                    "CA"
+                ]
+            },
+            "input": false,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": [
+                    "US",
+                    "CA"
+                ]
+            },
+            "input": [
+                "US"
+            ],
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": [
+                    "US",
+                    "CA"
+                ]
+            },
+            "input": [],
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": [
+                    "US",
+                    "CA"
+                ]
+            },
+            "input": "abc",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": [
+                    "US",
+                    "CA"
+                ]
+            },
+            "input": "(missing)",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": [
+                    1,
+                    2
+                ]
+            },
+            "input": "US",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": [
+                    1,
+                    2
+                ]
+            },
+            "input": "us",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": [
+                    1,
+                    2
+                ]
+            },
+            "input": "CA",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": [
+                    1,
+                    2
+                ]
+            },
+            "input": "1",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": [
+                    1,
+                    2
+                ]
+            },
+            "input": 1,
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": [
+                    1,
+                    2
+                ]
+            },
+            "input": "1.0",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": [
+                    1,
+                    2
+                ]
+            },
+            "input": 0,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": [
+                    1,
+                    2
+                ]
+            },
+            "input": "0",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": [
+                    1,
+                    2
+                ]
+            },
+            "input": "",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": [
+                    1,
+                    2
+                ]
+            },
+            "input": "  ",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": [
+                    1,
+                    2
+                ]
+            },
+            "input": null,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": [
+                    1,
+                    2
+                ]
+            },
+            "input": true,
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": [
+                    1,
+                    2
+                ]
+            },
+            "input": false,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": [
+                    1,
+                    2
+                ]
+            },
+            "input": [
+                "US"
+            ],
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": [
+                    1,
+                    2
+                ]
+            },
+            "input": [],
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": [
+                    1,
+                    2
+                ]
+            },
+            "input": "abc",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": [
+                    1,
+                    2
+                ]
+            },
+            "input": "(missing)",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": "US"
+            },
+            "input": "US",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": "US"
+            },
+            "input": "us",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": "US"
+            },
+            "input": "CA",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": "US"
+            },
+            "input": "1",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": "US"
+            },
+            "input": 1,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": "US"
+            },
+            "input": "1.0",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": "US"
+            },
+            "input": 0,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": "US"
+            },
+            "input": "0",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": "US"
+            },
+            "input": "",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": "US"
+            },
+            "input": "  ",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": "US"
+            },
+            "input": null,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": "US"
+            },
+            "input": true,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": "US"
+            },
+            "input": false,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": "US"
+            },
+            "input": [
+                "US"
+            ],
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": "US"
+            },
+            "input": [],
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": "US"
+            },
+            "input": "abc",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "in",
+                "value": "US"
+            },
+            "input": "(missing)",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "not_in",
+                "value": [
+                    "US",
+                    "CA"
+                ]
+            },
+            "input": "US",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "not_in",
+                "value": [
+                    "US",
+                    "CA"
+                ]
+            },
+            "input": "us",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "not_in",
+                "value": [
+                    "US",
+                    "CA"
+                ]
+            },
+            "input": "CA",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "not_in",
+                "value": [
+                    "US",
+                    "CA"
+                ]
+            },
+            "input": "1",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "not_in",
+                "value": [
+                    "US",
+                    "CA"
+                ]
+            },
+            "input": 1,
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "not_in",
+                "value": [
+                    "US",
+                    "CA"
+                ]
+            },
+            "input": "1.0",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "not_in",
+                "value": [
+                    "US",
+                    "CA"
+                ]
+            },
+            "input": 0,
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "not_in",
+                "value": [
+                    "US",
+                    "CA"
+                ]
+            },
+            "input": "0",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "not_in",
+                "value": [
+                    "US",
+                    "CA"
+                ]
+            },
+            "input": "",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "not_in",
+                "value": [
+                    "US",
+                    "CA"
+                ]
+            },
+            "input": "  ",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "not_in",
+                "value": [
+                    "US",
+                    "CA"
+                ]
+            },
+            "input": null,
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "not_in",
+                "value": [
+                    "US",
+                    "CA"
+                ]
+            },
+            "input": true,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "not_in",
+                "value": [
+                    "US",
+                    "CA"
+                ]
+            },
+            "input": false,
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "not_in",
+                "value": [
+                    "US",
+                    "CA"
+                ]
+            },
+            "input": [
+                "US"
+            ],
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "not_in",
+                "value": [
+                    "US",
+                    "CA"
+                ]
+            },
+            "input": [],
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "not_in",
+                "value": [
+                    "US",
+                    "CA"
+                ]
+            },
+            "input": "abc",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "not_in",
+                "value": [
+                    "US",
+                    "CA"
+                ]
+            },
+            "input": "(missing)",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "not_in",
+                "value": "US"
+            },
+            "input": "US",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "not_in",
+                "value": "US"
+            },
+            "input": "us",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "not_in",
+                "value": "US"
+            },
+            "input": "CA",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "not_in",
+                "value": "US"
+            },
+            "input": "1",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "not_in",
+                "value": "US"
+            },
+            "input": 1,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "not_in",
+                "value": "US"
+            },
+            "input": "1.0",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "not_in",
+                "value": "US"
+            },
+            "input": 0,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "not_in",
+                "value": "US"
+            },
+            "input": "0",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "not_in",
+                "value": "US"
+            },
+            "input": "",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "not_in",
+                "value": "US"
+            },
+            "input": "  ",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "not_in",
+                "value": "US"
+            },
+            "input": null,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "not_in",
+                "value": "US"
+            },
+            "input": true,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "not_in",
+                "value": "US"
+            },
+            "input": false,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "not_in",
+                "value": "US"
+            },
+            "input": [
+                "US"
+            ],
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "not_in",
+                "value": "US"
+            },
+            "input": [],
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "not_in",
+                "value": "US"
+            },
+            "input": "abc",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "not_in",
+                "value": "US"
+            },
+            "input": "(missing)",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "filled",
+                "value": null
+            },
+            "input": "US",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "filled",
+                "value": null
+            },
+            "input": "us",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "filled",
+                "value": null
+            },
+            "input": "CA",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "filled",
+                "value": null
+            },
+            "input": "1",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "filled",
+                "value": null
+            },
+            "input": 1,
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "filled",
+                "value": null
+            },
+            "input": "1.0",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "filled",
+                "value": null
+            },
+            "input": 0,
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "filled",
+                "value": null
+            },
+            "input": "0",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "filled",
+                "value": null
+            },
+            "input": "",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "filled",
+                "value": null
+            },
+            "input": "  ",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "filled",
+                "value": null
+            },
+            "input": null,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "filled",
+                "value": null
+            },
+            "input": true,
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "filled",
+                "value": null
+            },
+            "input": false,
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "filled",
+                "value": null
+            },
+            "input": [
+                "US"
+            ],
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "filled",
+                "value": null
+            },
+            "input": [],
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "filled",
+                "value": null
+            },
+            "input": "abc",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "filled",
+                "value": null
+            },
+            "input": "(missing)",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "empty",
+                "value": null
+            },
+            "input": "US",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "empty",
+                "value": null
+            },
+            "input": "us",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "empty",
+                "value": null
+            },
+            "input": "CA",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "empty",
+                "value": null
+            },
+            "input": "1",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "empty",
+                "value": null
+            },
+            "input": 1,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "empty",
+                "value": null
+            },
+            "input": "1.0",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "empty",
+                "value": null
+            },
+            "input": 0,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "empty",
+                "value": null
+            },
+            "input": "0",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "empty",
+                "value": null
+            },
+            "input": "",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "empty",
+                "value": null
+            },
+            "input": "  ",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "empty",
+                "value": null
+            },
+            "input": null,
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "empty",
+                "value": null
+            },
+            "input": true,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "empty",
+                "value": null
+            },
+            "input": false,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "empty",
+                "value": null
+            },
+            "input": [
+                "US"
+            ],
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "empty",
+                "value": null
+            },
+            "input": [],
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "empty",
+                "value": null
+            },
+            "input": "abc",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "empty",
+                "value": null
+            },
+            "input": "(missing)",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "unknown",
+                "value": "US"
+            },
+            "input": "US",
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "unknown",
+                "value": "US"
+            },
+            "input": "us",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "unknown",
+                "value": "US"
+            },
+            "input": "CA",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "unknown",
+                "value": "US"
+            },
+            "input": "1",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "unknown",
+                "value": "US"
+            },
+            "input": 1,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "unknown",
+                "value": "US"
+            },
+            "input": "1.0",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "unknown",
+                "value": "US"
+            },
+            "input": 0,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "unknown",
+                "value": "US"
+            },
+            "input": "0",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "unknown",
+                "value": "US"
+            },
+            "input": "",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "unknown",
+                "value": "US"
+            },
+            "input": "  ",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "unknown",
+                "value": "US"
+            },
+            "input": null,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "unknown",
+                "value": "US"
+            },
+            "input": true,
+            "visible": true
+        },
+        {
+            "condition": {
+                "operator": "unknown",
+                "value": "US"
+            },
+            "input": false,
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "unknown",
+                "value": "US"
+            },
+            "input": [
+                "US"
+            ],
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "unknown",
+                "value": "US"
+            },
+            "input": [],
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "unknown",
+                "value": "US"
+            },
+            "input": "abc",
+            "visible": false
+        },
+        {
+            "condition": {
+                "operator": "unknown",
+                "value": "US"
+            },
+            "input": "(missing)",
+            "visible": false
+        }
+    ],
+    "references": {
+        "fields": [
+            {
+                "key": "plan",
+                "group": "g1"
+            },
+            {
+                "key": "plan",
+                "group": "g3"
+            },
+            {
+                "key": "seats",
+                "group": "g2",
+                "conditions": [
+                    {
+                        "field": "plan",
+                        "value": "team"
+                    }
+                ]
+            },
+            {
+                "key": "exact",
+                "group": "g2",
+                "conditions": [
+                    {
+                        "field": "g3.plan",
+                        "value": "team"
+                    }
+                ]
+            },
+            {
+                "key": "ghost",
+                "group": "g2",
+                "conditions": [
+                    {
+                        "field": "nothing",
+                        "operator": "empty"
+                    }
+                ]
+            },
+            {
+                "key": "both",
+                "group": "g2",
+                "conditions": [
+                    {
+                        "field": "plan",
+                        "value": "team"
+                    },
+                    {
+                        "field": "g3.plan",
+                        "operator": "filled"
+                    }
+                ]
+            },
+            {
+                "key": "own",
+                "group": "g3",
+                "conditions": [
+                    {
+                        "field": "plan",
+                        "value": "team"
+                    }
+                ]
+            },
+            {
+                "key": "junk",
+                "group": "g3",
+                "conditions": [
+                    "not-a-condition",
+                    {
+                        "operator": "empty"
+                    }
+                ]
+            }
+        ],
+        "cases": [
+            {
+                "field": "g3.own",
+                "input": {
+                    "g1": {
+                        "plan": "team"
+                    }
+                },
+                "visible": false
+            },
+            {
+                "field": "g3.own",
+                "input": {
+                    "g3": {
+                        "plan": "team"
+                    }
+                },
+                "visible": true
+            },
+            {
+                "field": "g3.own",
+                "input": {
+                    "g1": {
+                        "plan": "team"
+                    },
+                    "g3": {
+                        "plan": "solo"
+                    }
+                },
+                "visible": false
+            },
+            {
+                "field": "g3.own",
+                "input": [],
+                "visible": false
+            },
+            {
+                "field": "g3.junk",
+                "input": {
+                    "g1": {
+                        "plan": "team"
+                    }
+                },
+                "visible": true
+            },
+            {
+                "field": "g3.junk",
+                "input": {
+                    "g3": {
+                        "plan": "team"
+                    }
+                },
+                "visible": true
+            },
+            {
+                "field": "g3.junk",
+                "input": {
+                    "g1": {
+                        "plan": "team"
+                    },
+                    "g3": {
+                        "plan": "solo"
+                    }
+                },
+                "visible": true
+            },
+            {
+                "field": "g3.junk",
+                "input": [],
+                "visible": true
+            },
+            {
+                "field": "g2.seats",
+                "input": {
+                    "g1": {
+                        "plan": "team"
+                    }
+                },
+                "visible": true
+            },
+            {
+                "field": "g2.seats",
+                "input": {
+                    "g3": {
+                        "plan": "team"
+                    }
+                },
+                "visible": false
+            },
+            {
+                "field": "g2.seats",
+                "input": {
+                    "g1": {
+                        "plan": "team"
+                    },
+                    "g3": {
+                        "plan": "solo"
+                    }
+                },
+                "visible": true
+            },
+            {
+                "field": "g2.seats",
+                "input": [],
+                "visible": false
+            },
+            {
+                "field": "g2.exact",
+                "input": {
+                    "g1": {
+                        "plan": "team"
+                    }
+                },
+                "visible": false
+            },
+            {
+                "field": "g2.exact",
+                "input": {
+                    "g3": {
+                        "plan": "team"
+                    }
+                },
+                "visible": true
+            },
+            {
+                "field": "g2.exact",
+                "input": {
+                    "g1": {
+                        "plan": "team"
+                    },
+                    "g3": {
+                        "plan": "solo"
+                    }
+                },
+                "visible": false
+            },
+            {
+                "field": "g2.exact",
+                "input": [],
+                "visible": false
+            },
+            {
+                "field": "g2.ghost",
+                "input": {
+                    "g1": {
+                        "plan": "team"
+                    }
+                },
+                "visible": true
+            },
+            {
+                "field": "g2.ghost",
+                "input": {
+                    "g3": {
+                        "plan": "team"
+                    }
+                },
+                "visible": true
+            },
+            {
+                "field": "g2.ghost",
+                "input": {
+                    "g1": {
+                        "plan": "team"
+                    },
+                    "g3": {
+                        "plan": "solo"
+                    }
+                },
+                "visible": true
+            },
+            {
+                "field": "g2.ghost",
+                "input": [],
+                "visible": true
+            },
+            {
+                "field": "g2.both",
+                "input": {
+                    "g1": {
+                        "plan": "team"
+                    }
+                },
+                "visible": false
+            },
+            {
+                "field": "g2.both",
+                "input": {
+                    "g3": {
+                        "plan": "team"
+                    }
+                },
+                "visible": false
+            },
+            {
+                "field": "g2.both",
+                "input": {
+                    "g1": {
+                        "plan": "team"
+                    },
+                    "g3": {
+                        "plan": "solo"
+                    }
+                },
+                "visible": true
+            },
+            {
+                "field": "g2.both",
+                "input": [],
+                "visible": false
+            }
+        ]
+    }
+}

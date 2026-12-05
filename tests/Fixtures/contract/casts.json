@@ -1,0 +1,3784 @@
+{
+    "cases": [
+        {
+            "type": "text",
+            "raw": null,
+            "typed": [
+                "null",
+                null
+            ]
+        },
+        {
+            "type": "text",
+            "raw": "",
+            "typed": [
+                "string",
+                ""
+            ]
+        },
+        {
+            "type": "text",
+            "raw": "abc",
+            "typed": [
+                "string",
+                "abc"
+            ]
+        },
+        {
+            "type": "text",
+            "raw": "42",
+            "typed": [
+                "string",
+                "42"
+            ]
+        },
+        {
+            "type": "text",
+            "raw": "-7",
+            "typed": [
+                "string",
+                "-7"
+            ]
+        },
+        {
+            "type": "text",
+            "raw": "05",
+            "typed": [
+                "string",
+                "05"
+            ]
+        },
+        {
+            "type": "text",
+            "raw": "1.5",
+            "typed": [
+                "string",
+                "1.5"
+            ]
+        },
+        {
+            "type": "text",
+            "raw": "1e3",
+            "typed": [
+                "string",
+                "1e3"
+            ]
+        },
+        {
+            "type": "text",
+            "raw": " 12",
+            "typed": [
+                "string",
+                " 12"
+            ]
+        },
+        {
+            "type": "text",
+            "raw": 42,
+            "typed": [
+                "int",
+                42
+            ]
+        },
+        {
+            "type": "text",
+            "raw": 1.0,
+            "typed": [
+                "float",
+                1.0
+            ]
+        },
+        {
+            "type": "text",
+            "raw": 1.5,
+            "typed": [
+                "float",
+                1.5
+            ]
+        },
+        {
+            "type": "text",
+            "raw": -0.0,
+            "typed": [
+                "float",
+                -0.0
+            ]
+        },
+        {
+            "type": "text",
+            "raw": true,
+            "typed": [
+                "bool",
+                true
+            ]
+        },
+        {
+            "type": "text",
+            "raw": false,
+            "typed": [
+                "bool",
+                false
+            ]
+        },
+        {
+            "type": "text",
+            "raw": "1",
+            "typed": [
+                "string",
+                "1"
+            ]
+        },
+        {
+            "type": "text",
+            "raw": "0",
+            "typed": [
+                "string",
+                "0"
+            ]
+        },
+        {
+            "type": "text",
+            "raw": "true",
+            "typed": [
+                "string",
+                "true"
+            ]
+        },
+        {
+            "type": "text",
+            "raw": "false",
+            "typed": [
+                "string",
+                "false"
+            ]
+        },
+        {
+            "type": "text",
+            "raw": "yes",
+            "typed": [
+                "string",
+                "yes"
+            ]
+        },
+        {
+            "type": "text",
+            "raw": "no",
+            "typed": [
+                "string",
+                "no"
+            ]
+        },
+        {
+            "type": "text",
+            "raw": "on",
+            "typed": [
+                "string",
+                "on"
+            ]
+        },
+        {
+            "type": "text",
+            "raw": "off",
+            "typed": [
+                "string",
+                "off"
+            ]
+        },
+        {
+            "type": "text",
+            "raw": "null",
+            "typed": [
+                "string",
+                "null"
+            ]
+        },
+        {
+            "type": "text",
+            "raw": "2024-02-29",
+            "typed": [
+                "string",
+                "2024-02-29"
+            ]
+        },
+        {
+            "type": "text",
+            "raw": "2024-02-29 13:45:00",
+            "typed": [
+                "string",
+                "2024-02-29 13:45:00"
+            ]
+        },
+        {
+            "type": "text",
+            "raw": "2024-02-29T13:45:00+02:00",
+            "typed": [
+                "string",
+                "2024-02-29T13:45:00+02:00"
+            ]
+        },
+        {
+            "type": "text",
+            "raw": "not a date",
+            "typed": [
+                "string",
+                "not a date"
+            ]
+        },
+        {
+            "type": "text",
+            "raw": "[\"a\",\"b\"]",
+            "typed": [
+                "string",
+                "[\"a\",\"b\"]"
+            ]
+        },
+        {
+            "type": "text",
+            "raw": "{\"k\":\"v\"}",
+            "typed": [
+                "string",
+                "{\"k\":\"v\"}"
+            ]
+        },
+        {
+            "type": "text",
+            "raw": "[1",
+            "typed": [
+                "string",
+                "[1"
+            ]
+        },
+        {
+            "type": "text",
+            "raw": "\"x\"",
+            "typed": [
+                "string",
+                "\"x\""
+            ]
+        },
+        {
+            "type": "text",
+            "raw": [
+                "a",
+                "b"
+            ],
+            "typed": [
+                "array",
+                [
+                    "a",
+                    "b"
+                ]
+            ]
+        },
+        {
+            "type": "text",
+            "raw": {
+                "k": "v"
+            },
+            "typed": [
+                "array",
+                {
+                    "k": "v"
+                }
+            ]
+        },
+        {
+            "type": "text",
+            "raw": [],
+            "typed": [
+                "array",
+                []
+            ]
+        },
+        {
+            "type": "number",
+            "raw": null,
+            "typed": [
+                "null",
+                null
+            ]
+        },
+        {
+            "type": "number",
+            "raw": "",
+            "typed": [
+                "string",
+                ""
+            ]
+        },
+        {
+            "type": "number",
+            "raw": "abc",
+            "typed": [
+                "string",
+                "abc"
+            ]
+        },
+        {
+            "type": "number",
+            "raw": "42",
+            "typed": [
+                "int",
+                42
+            ]
+        },
+        {
+            "type": "number",
+            "raw": "-7",
+            "typed": [
+                "int",
+                -7
+            ]
+        },
+        {
+            "type": "number",
+            "raw": "05",
+            "typed": [
+                "string",
+                "05"
+            ]
+        },
+        {
+            "type": "number",
+            "raw": "1.5",
+            "typed": [
+                "string",
+                "1.5"
+            ]
+        },
+        {
+            "type": "number",
+            "raw": "1e3",
+            "typed": [
+                "string",
+                "1e3"
+            ]
+        },
+        {
+            "type": "number",
+            "raw": " 12",
+            "typed": [
+                "int",
+                12
+            ]
+        },
+        {
+            "type": "number",
+            "raw": 42,
+            "typed": [
+                "int",
+                42
+            ]
+        },
+        {
+            "type": "number",
+            "raw": 1.0,
+            "typed": [
+                "int",
+                1
+            ]
+        },
+        {
+            "type": "number",
+            "raw": 1.5,
+            "typed": [
+                "float",
+                1.5
+            ]
+        },
+        {
+            "type": "number",
+            "raw": -0.0,
+            "typed": [
+                "int",
+                0
+            ]
+        },
+        {
+            "type": "number",
+            "raw": true,
+            "typed": [
+                "bool",
+                true
+            ]
+        },
+        {
+            "type": "number",
+            "raw": false,
+            "typed": [
+                "bool",
+                false
+            ]
+        },
+        {
+            "type": "number",
+            "raw": "1",
+            "typed": [
+                "int",
+                1
+            ]
+        },
+        {
+            "type": "number",
+            "raw": "0",
+            "typed": [
+                "int",
+                0
+            ]
+        },
+        {
+            "type": "number",
+            "raw": "true",
+            "typed": [
+                "string",
+                "true"
+            ]
+        },
+        {
+            "type": "number",
+            "raw": "false",
+            "typed": [
+                "string",
+                "false"
+            ]
+        },
+        {
+            "type": "number",
+            "raw": "yes",
+            "typed": [
+                "string",
+                "yes"
+            ]
+        },
+        {
+            "type": "number",
+            "raw": "no",
+            "typed": [
+                "string",
+                "no"
+            ]
+        },
+        {
+            "type": "number",
+            "raw": "on",
+            "typed": [
+                "string",
+                "on"
+            ]
+        },
+        {
+            "type": "number",
+            "raw": "off",
+            "typed": [
+                "string",
+                "off"
+            ]
+        },
+        {
+            "type": "number",
+            "raw": "null",
+            "typed": [
+                "string",
+                "null"
+            ]
+        },
+        {
+            "type": "number",
+            "raw": "2024-02-29",
+            "typed": [
+                "string",
+                "2024-02-29"
+            ]
+        },
+        {
+            "type": "number",
+            "raw": "2024-02-29 13:45:00",
+            "typed": [
+                "string",
+                "2024-02-29 13:45:00"
+            ]
+        },
+        {
+            "type": "number",
+            "raw": "2024-02-29T13:45:00+02:00",
+            "typed": [
+                "string",
+                "2024-02-29T13:45:00+02:00"
+            ]
+        },
+        {
+            "type": "number",
+            "raw": "not a date",
+            "typed": [
+                "string",
+                "not a date"
+            ]
+        },
+        {
+            "type": "number",
+            "raw": "[\"a\",\"b\"]",
+            "typed": [
+                "string",
+                "[\"a\",\"b\"]"
+            ]
+        },
+        {
+            "type": "number",
+            "raw": "{\"k\":\"v\"}",
+            "typed": [
+                "string",
+                "{\"k\":\"v\"}"
+            ]
+        },
+        {
+            "type": "number",
+            "raw": "[1",
+            "typed": [
+                "string",
+                "[1"
+            ]
+        },
+        {
+            "type": "number",
+            "raw": "\"x\"",
+            "typed": [
+                "string",
+                "\"x\""
+            ]
+        },
+        {
+            "type": "number",
+            "raw": [
+                "a",
+                "b"
+            ],
+            "typed": [
+                "array",
+                [
+                    "a",
+                    "b"
+                ]
+            ]
+        },
+        {
+            "type": "number",
+            "raw": {
+                "k": "v"
+            },
+            "typed": [
+                "array",
+                {
+                    "k": "v"
+                }
+            ]
+        },
+        {
+            "type": "number",
+            "raw": [],
+            "typed": [
+                "array",
+                []
+            ]
+        },
+        {
+            "type": "range",
+            "raw": null,
+            "typed": [
+                "null",
+                null
+            ]
+        },
+        {
+            "type": "range",
+            "raw": "",
+            "typed": [
+                "string",
+                ""
+            ]
+        },
+        {
+            "type": "range",
+            "raw": "abc",
+            "typed": [
+                "string",
+                "abc"
+            ]
+        },
+        {
+            "type": "range",
+            "raw": "42",
+            "typed": [
+                "int",
+                42
+            ]
+        },
+        {
+            "type": "range",
+            "raw": "-7",
+            "typed": [
+                "int",
+                -7
+            ]
+        },
+        {
+            "type": "range",
+            "raw": "05",
+            "typed": [
+                "string",
+                "05"
+            ]
+        },
+        {
+            "type": "range",
+            "raw": "1.5",
+            "typed": [
+                "string",
+                "1.5"
+            ]
+        },
+        {
+            "type": "range",
+            "raw": "1e3",
+            "typed": [
+                "string",
+                "1e3"
+            ]
+        },
+        {
+            "type": "range",
+            "raw": " 12",
+            "typed": [
+                "int",
+                12
+            ]
+        },
+        {
+            "type": "range",
+            "raw": 42,
+            "typed": [
+                "int",
+                42
+            ]
+        },
+        {
+            "type": "range",
+            "raw": 1.0,
+            "typed": [
+                "int",
+                1
+            ]
+        },
+        {
+            "type": "range",
+            "raw": 1.5,
+            "typed": [
+                "float",
+                1.5
+            ]
+        },
+        {
+            "type": "range",
+            "raw": -0.0,
+            "typed": [
+                "int",
+                0
+            ]
+        },
+        {
+            "type": "range",
+            "raw": true,
+            "typed": [
+                "bool",
+                true
+            ]
+        },
+        {
+            "type": "range",
+            "raw": false,
+            "typed": [
+                "bool",
+                false
+            ]
+        },
+        {
+            "type": "range",
+            "raw": "1",
+            "typed": [
+                "int",
+                1
+            ]
+        },
+        {
+            "type": "range",
+            "raw": "0",
+            "typed": [
+                "int",
+                0
+            ]
+        },
+        {
+            "type": "range",
+            "raw": "true",
+            "typed": [
+                "string",
+                "true"
+            ]
+        },
+        {
+            "type": "range",
+            "raw": "false",
+            "typed": [
+                "string",
+                "false"
+            ]
+        },
+        {
+            "type": "range",
+            "raw": "yes",
+            "typed": [
+                "string",
+                "yes"
+            ]
+        },
+        {
+            "type": "range",
+            "raw": "no",
+            "typed": [
+                "string",
+                "no"
+            ]
+        },
+        {
+            "type": "range",
+            "raw": "on",
+            "typed": [
+                "string",
+                "on"
+            ]
+        },
+        {
+            "type": "range",
+            "raw": "off",
+            "typed": [
+                "string",
+                "off"
+            ]
+        },
+        {
+            "type": "range",
+            "raw": "null",
+            "typed": [
+                "string",
+                "null"
+            ]
+        },
+        {
+            "type": "range",
+            "raw": "2024-02-29",
+            "typed": [
+                "string",
+                "2024-02-29"
+            ]
+        },
+        {
+            "type": "range",
+            "raw": "2024-02-29 13:45:00",
+            "typed": [
+                "string",
+                "2024-02-29 13:45:00"
+            ]
+        },
+        {
+            "type": "range",
+            "raw": "2024-02-29T13:45:00+02:00",
+            "typed": [
+                "string",
+                "2024-02-29T13:45:00+02:00"
+            ]
+        },
+        {
+            "type": "range",
+            "raw": "not a date",
+            "typed": [
+                "string",
+                "not a date"
+            ]
+        },
+        {
+            "type": "range",
+            "raw": "[\"a\",\"b\"]",
+            "typed": [
+                "string",
+                "[\"a\",\"b\"]"
+            ]
+        },
+        {
+            "type": "range",
+            "raw": "{\"k\":\"v\"}",
+            "typed": [
+                "string",
+                "{\"k\":\"v\"}"
+            ]
+        },
+        {
+            "type": "range",
+            "raw": "[1",
+            "typed": [
+                "string",
+                "[1"
+            ]
+        },
+        {
+            "type": "range",
+            "raw": "\"x\"",
+            "typed": [
+                "string",
+                "\"x\""
+            ]
+        },
+        {
+            "type": "range",
+            "raw": [
+                "a",
+                "b"
+            ],
+            "typed": [
+                "array",
+                [
+                    "a",
+                    "b"
+                ]
+            ]
+        },
+        {
+            "type": "range",
+            "raw": {
+                "k": "v"
+            },
+            "typed": [
+                "array",
+                {
+                    "k": "v"
+                }
+            ]
+        },
+        {
+            "type": "range",
+            "raw": [],
+            "typed": [
+                "array",
+                []
+            ]
+        },
+        {
+            "type": "float",
+            "raw": null,
+            "typed": [
+                "null",
+                null
+            ]
+        },
+        {
+            "type": "float",
+            "raw": "",
+            "typed": [
+                "string",
+                ""
+            ]
+        },
+        {
+            "type": "float",
+            "raw": "abc",
+            "typed": [
+                "string",
+                "abc"
+            ]
+        },
+        {
+            "type": "float",
+            "raw": "42",
+            "typed": [
+                "float",
+                42.0
+            ]
+        },
+        {
+            "type": "float",
+            "raw": "-7",
+            "typed": [
+                "float",
+                -7.0
+            ]
+        },
+        {
+            "type": "float",
+            "raw": "05",
+            "typed": [
+                "float",
+                5.0
+            ]
+        },
+        {
+            "type": "float",
+            "raw": "1.5",
+            "typed": [
+                "float",
+                1.5
+            ]
+        },
+        {
+            "type": "float",
+            "raw": "1e3",
+            "typed": [
+                "float",
+                1000.0
+            ]
+        },
+        {
+            "type": "float",
+            "raw": " 12",
+            "typed": [
+                "float",
+                12.0
+            ]
+        },
+        {
+            "type": "float",
+            "raw": 42,
+            "typed": [
+                "float",
+                42.0
+            ]
+        },
+        {
+            "type": "float",
+            "raw": 1.0,
+            "typed": [
+                "float",
+                1.0
+            ]
+        },
+        {
+            "type": "float",
+            "raw": 1.5,
+            "typed": [
+                "float",
+                1.5
+            ]
+        },
+        {
+            "type": "float",
+            "raw": -0.0,
+            "typed": [
+                "float",
+                -0.0
+            ]
+        },
+        {
+            "type": "float",
+            "raw": true,
+            "typed": [
+                "bool",
+                true
+            ]
+        },
+        {
+            "type": "float",
+            "raw": false,
+            "typed": [
+                "bool",
+                false
+            ]
+        },
+        {
+            "type": "float",
+            "raw": "1",
+            "typed": [
+                "float",
+                1.0
+            ]
+        },
+        {
+            "type": "float",
+            "raw": "0",
+            "typed": [
+                "float",
+                0.0
+            ]
+        },
+        {
+            "type": "float",
+            "raw": "true",
+            "typed": [
+                "string",
+                "true"
+            ]
+        },
+        {
+            "type": "float",
+            "raw": "false",
+            "typed": [
+                "string",
+                "false"
+            ]
+        },
+        {
+            "type": "float",
+            "raw": "yes",
+            "typed": [
+                "string",
+                "yes"
+            ]
+        },
+        {
+            "type": "float",
+            "raw": "no",
+            "typed": [
+                "string",
+                "no"
+            ]
+        },
+        {
+            "type": "float",
+            "raw": "on",
+            "typed": [
+                "string",
+                "on"
+            ]
+        },
+        {
+            "type": "float",
+            "raw": "off",
+            "typed": [
+                "string",
+                "off"
+            ]
+        },
+        {
+            "type": "float",
+            "raw": "null",
+            "typed": [
+                "string",
+                "null"
+            ]
+        },
+        {
+            "type": "float",
+            "raw": "2024-02-29",
+            "typed": [
+                "string",
+                "2024-02-29"
+            ]
+        },
+        {
+            "type": "float",
+            "raw": "2024-02-29 13:45:00",
+            "typed": [
+                "string",
+                "2024-02-29 13:45:00"
+            ]
+        },
+        {
+            "type": "float",
+            "raw": "2024-02-29T13:45:00+02:00",
+            "typed": [
+                "string",
+                "2024-02-29T13:45:00+02:00"
+            ]
+        },
+        {
+            "type": "float",
+            "raw": "not a date",
+            "typed": [
+                "string",
+                "not a date"
+            ]
+        },
+        {
+            "type": "float",
+            "raw": "[\"a\",\"b\"]",
+            "typed": [
+                "string",
+                "[\"a\",\"b\"]"
+            ]
+        },
+        {
+            "type": "float",
+            "raw": "{\"k\":\"v\"}",
+            "typed": [
+                "string",
+                "{\"k\":\"v\"}"
+            ]
+        },
+        {
+            "type": "float",
+            "raw": "[1",
+            "typed": [
+                "string",
+                "[1"
+            ]
+        },
+        {
+            "type": "float",
+            "raw": "\"x\"",
+            "typed": [
+                "string",
+                "\"x\""
+            ]
+        },
+        {
+            "type": "float",
+            "raw": [
+                "a",
+                "b"
+            ],
+            "typed": [
+                "array",
+                [
+                    "a",
+                    "b"
+                ]
+            ]
+        },
+        {
+            "type": "float",
+            "raw": {
+                "k": "v"
+            },
+            "typed": [
+                "array",
+                {
+                    "k": "v"
+                }
+            ]
+        },
+        {
+            "type": "float",
+            "raw": [],
+            "typed": [
+                "array",
+                []
+            ]
+        },
+        {
+            "type": "decimal",
+            "raw": null,
+            "typed": [
+                "null",
+                null
+            ]
+        },
+        {
+            "type": "decimal",
+            "raw": "",
+            "typed": [
+                "string",
+                ""
+            ]
+        },
+        {
+            "type": "decimal",
+            "raw": "abc",
+            "typed": [
+                "string",
+                "abc"
+            ]
+        },
+        {
+            "type": "decimal",
+            "raw": "42",
+            "typed": [
+                "float",
+                42.0
+            ]
+        },
+        {
+            "type": "decimal",
+            "raw": "-7",
+            "typed": [
+                "float",
+                -7.0
+            ]
+        },
+        {
+            "type": "decimal",
+            "raw": "05",
+            "typed": [
+                "float",
+                5.0
+            ]
+        },
+        {
+            "type": "decimal",
+            "raw": "1.5",
+            "typed": [
+                "float",
+                1.5
+            ]
+        },
+        {
+            "type": "decimal",
+            "raw": "1e3",
+            "typed": [
+                "float",
+                1000.0
+            ]
+        },
+        {
+            "type": "decimal",
+            "raw": " 12",
+            "typed": [
+                "float",
+                12.0
+            ]
+        },
+        {
+            "type": "decimal",
+            "raw": 42,
+            "typed": [
+                "float",
+                42.0
+            ]
+        },
+        {
+            "type": "decimal",
+            "raw": 1.0,
+            "typed": [
+                "float",
+                1.0
+            ]
+        },
+        {
+            "type": "decimal",
+            "raw": 1.5,
+            "typed": [
+                "float",
+                1.5
+            ]
+        },
+        {
+            "type": "decimal",
+            "raw": -0.0,
+            "typed": [
+                "float",
+                -0.0
+            ]
+        },
+        {
+            "type": "decimal",
+            "raw": true,
+            "typed": [
+                "bool",
+                true
+            ]
+        },
+        {
+            "type": "decimal",
+            "raw": false,
+            "typed": [
+                "bool",
+                false
+            ]
+        },
+        {
+            "type": "decimal",
+            "raw": "1",
+            "typed": [
+                "float",
+                1.0
+            ]
+        },
+        {
+            "type": "decimal",
+            "raw": "0",
+            "typed": [
+                "float",
+                0.0
+            ]
+        },
+        {
+            "type": "decimal",
+            "raw": "true",
+            "typed": [
+                "string",
+                "true"
+            ]
+        },
+        {
+            "type": "decimal",
+            "raw": "false",
+            "typed": [
+                "string",
+                "false"
+            ]
+        },
+        {
+            "type": "decimal",
+            "raw": "yes",
+            "typed": [
+                "string",
+                "yes"
+            ]
+        },
+        {
+            "type": "decimal",
+            "raw": "no",
+            "typed": [
+                "string",
+                "no"
+            ]
+        },
+        {
+            "type": "decimal",
+            "raw": "on",
+            "typed": [
+                "string",
+                "on"
+            ]
+        },
+        {
+            "type": "decimal",
+            "raw": "off",
+            "typed": [
+                "string",
+                "off"
+            ]
+        },
+        {
+            "type": "decimal",
+            "raw": "null",
+            "typed": [
+                "string",
+                "null"
+            ]
+        },
+        {
+            "type": "decimal",
+            "raw": "2024-02-29",
+            "typed": [
+                "string",
+                "2024-02-29"
+            ]
+        },
+        {
+            "type": "decimal",
+            "raw": "2024-02-29 13:45:00",
+            "typed": [
+                "string",
+                "2024-02-29 13:45:00"
+            ]
+        },
+        {
+            "type": "decimal",
+            "raw": "2024-02-29T13:45:00+02:00",
+            "typed": [
+                "string",
+                "2024-02-29T13:45:00+02:00"
+            ]
+        },
+        {
+            "type": "decimal",
+            "raw": "not a date",
+            "typed": [
+                "string",
+                "not a date"
+            ]
+        },
+        {
+            "type": "decimal",
+            "raw": "[\"a\",\"b\"]",
+            "typed": [
+                "string",
+                "[\"a\",\"b\"]"
+            ]
+        },
+        {
+            "type": "decimal",
+            "raw": "{\"k\":\"v\"}",
+            "typed": [
+                "string",
+                "{\"k\":\"v\"}"
+            ]
+        },
+        {
+            "type": "decimal",
+            "raw": "[1",
+            "typed": [
+                "string",
+                "[1"
+            ]
+        },
+        {
+            "type": "decimal",
+            "raw": "\"x\"",
+            "typed": [
+                "string",
+                "\"x\""
+            ]
+        },
+        {
+            "type": "decimal",
+            "raw": [
+                "a",
+                "b"
+            ],
+            "typed": [
+                "array",
+                [
+                    "a",
+                    "b"
+                ]
+            ]
+        },
+        {
+            "type": "decimal",
+            "raw": {
+                "k": "v"
+            },
+            "typed": [
+                "array",
+                {
+                    "k": "v"
+                }
+            ]
+        },
+        {
+            "type": "decimal",
+            "raw": [],
+            "typed": [
+                "array",
+                []
+            ]
+        },
+        {
+            "type": "checkbox",
+            "raw": null,
+            "typed": [
+                "null",
+                null
+            ]
+        },
+        {
+            "type": "checkbox",
+            "raw": "",
+            "typed": [
+                "bool",
+                false
+            ]
+        },
+        {
+            "type": "checkbox",
+            "raw": "abc",
+            "typed": [
+                "string",
+                "abc"
+            ]
+        },
+        {
+            "type": "checkbox",
+            "raw": "42",
+            "typed": [
+                "string",
+                "42"
+            ]
+        },
+        {
+            "type": "checkbox",
+            "raw": "-7",
+            "typed": [
+                "string",
+                "-7"
+            ]
+        },
+        {
+            "type": "checkbox",
+            "raw": "05",
+            "typed": [
+                "string",
+                "05"
+            ]
+        },
+        {
+            "type": "checkbox",
+            "raw": "1.5",
+            "typed": [
+                "string",
+                "1.5"
+            ]
+        },
+        {
+            "type": "checkbox",
+            "raw": "1e3",
+            "typed": [
+                "string",
+                "1e3"
+            ]
+        },
+        {
+            "type": "checkbox",
+            "raw": " 12",
+            "typed": [
+                "string",
+                " 12"
+            ]
+        },
+        {
+            "type": "checkbox",
+            "raw": 42,
+            "typed": [
+                "int",
+                42
+            ]
+        },
+        {
+            "type": "checkbox",
+            "raw": 1.0,
+            "typed": [
+                "bool",
+                true
+            ]
+        },
+        {
+            "type": "checkbox",
+            "raw": 1.5,
+            "typed": [
+                "float",
+                1.5
+            ]
+        },
+        {
+            "type": "checkbox",
+            "raw": -0.0,
+            "typed": [
+                "float",
+                -0.0
+            ]
+        },
+        {
+            "type": "checkbox",
+            "raw": true,
+            "typed": [
+                "bool",
+                true
+            ]
+        },
+        {
+            "type": "checkbox",
+            "raw": false,
+            "typed": [
+                "bool",
+                false
+            ]
+        },
+        {
+            "type": "checkbox",
+            "raw": "1",
+            "typed": [
+                "bool",
+                true
+            ]
+        },
+        {
+            "type": "checkbox",
+            "raw": "0",
+            "typed": [
+                "bool",
+                false
+            ]
+        },
+        {
+            "type": "checkbox",
+            "raw": "true",
+            "typed": [
+                "bool",
+                true
+            ]
+        },
+        {
+            "type": "checkbox",
+            "raw": "false",
+            "typed": [
+                "bool",
+                false
+            ]
+        },
+        {
+            "type": "checkbox",
+            "raw": "yes",
+            "typed": [
+                "bool",
+                true
+            ]
+        },
+        {
+            "type": "checkbox",
+            "raw": "no",
+            "typed": [
+                "bool",
+                false
+            ]
+        },
+        {
+            "type": "checkbox",
+            "raw": "on",
+            "typed": [
+                "bool",
+                true
+            ]
+        },
+        {
+            "type": "checkbox",
+            "raw": "off",
+            "typed": [
+                "bool",
+                false
+            ]
+        },
+        {
+            "type": "checkbox",
+            "raw": "null",
+            "typed": [
+                "string",
+                "null"
+            ]
+        },
+        {
+            "type": "checkbox",
+            "raw": "2024-02-29",
+            "typed": [
+                "string",
+                "2024-02-29"
+            ]
+        },
+        {
+            "type": "checkbox",
+            "raw": "2024-02-29 13:45:00",
+            "typed": [
+                "string",
+                "2024-02-29 13:45:00"
+            ]
+        },
+        {
+            "type": "checkbox",
+            "raw": "2024-02-29T13:45:00+02:00",
+            "typed": [
+                "string",
+                "2024-02-29T13:45:00+02:00"
+            ]
+        },
+        {
+            "type": "checkbox",
+            "raw": "not a date",
+            "typed": [
+                "string",
+                "not a date"
+            ]
+        },
+        {
+            "type": "checkbox",
+            "raw": "[\"a\",\"b\"]",
+            "typed": [
+                "string",
+                "[\"a\",\"b\"]"
+            ]
+        },
+        {
+            "type": "checkbox",
+            "raw": "{\"k\":\"v\"}",
+            "typed": [
+                "string",
+                "{\"k\":\"v\"}"
+            ]
+        },
+        {
+            "type": "checkbox",
+            "raw": "[1",
+            "typed": [
+                "string",
+                "[1"
+            ]
+        },
+        {
+            "type": "checkbox",
+            "raw": "\"x\"",
+            "typed": [
+                "string",
+                "\"x\""
+            ]
+        },
+        {
+            "type": "checkbox",
+            "raw": [
+                "a",
+                "b"
+            ],
+            "typed": [
+                "array",
+                [
+                    "a",
+                    "b"
+                ]
+            ]
+        },
+        {
+            "type": "checkbox",
+            "raw": {
+                "k": "v"
+            },
+            "typed": [
+                "array",
+                {
+                    "k": "v"
+                }
+            ]
+        },
+        {
+            "type": "checkbox",
+            "raw": [],
+            "typed": [
+                "array",
+                []
+            ]
+        },
+        {
+            "type": "toggle",
+            "raw": null,
+            "typed": [
+                "null",
+                null
+            ]
+        },
+        {
+            "type": "toggle",
+            "raw": "",
+            "typed": [
+                "bool",
+                false
+            ]
+        },
+        {
+            "type": "toggle",
+            "raw": "abc",
+            "typed": [
+                "string",
+                "abc"
+            ]
+        },
+        {
+            "type": "toggle",
+            "raw": "42",
+            "typed": [
+                "string",
+                "42"
+            ]
+        },
+        {
+            "type": "toggle",
+            "raw": "-7",
+            "typed": [
+                "string",
+                "-7"
+            ]
+        },
+        {
+            "type": "toggle",
+            "raw": "05",
+            "typed": [
+                "string",
+                "05"
+            ]
+        },
+        {
+            "type": "toggle",
+            "raw": "1.5",
+            "typed": [
+                "string",
+                "1.5"
+            ]
+        },
+        {
+            "type": "toggle",
+            "raw": "1e3",
+            "typed": [
+                "string",
+                "1e3"
+            ]
+        },
+        {
+            "type": "toggle",
+            "raw": " 12",
+            "typed": [
+                "string",
+                " 12"
+            ]
+        },
+        {
+            "type": "toggle",
+            "raw": 42,
+            "typed": [
+                "int",
+                42
+            ]
+        },
+        {
+            "type": "toggle",
+            "raw": 1.0,
+            "typed": [
+                "bool",
+                true
+            ]
+        },
+        {
+            "type": "toggle",
+            "raw": 1.5,
+            "typed": [
+                "float",
+                1.5
+            ]
+        },
+        {
+            "type": "toggle",
+            "raw": -0.0,
+            "typed": [
+                "float",
+                -0.0
+            ]
+        },
+        {
+            "type": "toggle",
+            "raw": true,
+            "typed": [
+                "bool",
+                true
+            ]
+        },
+        {
+            "type": "toggle",
+            "raw": false,
+            "typed": [
+                "bool",
+                false
+            ]
+        },
+        {
+            "type": "toggle",
+            "raw": "1",
+            "typed": [
+                "bool",
+                true
+            ]
+        },
+        {
+            "type": "toggle",
+            "raw": "0",
+            "typed": [
+                "bool",
+                false
+            ]
+        },
+        {
+            "type": "toggle",
+            "raw": "true",
+            "typed": [
+                "bool",
+                true
+            ]
+        },
+        {
+            "type": "toggle",
+            "raw": "false",
+            "typed": [
+                "bool",
+                false
+            ]
+        },
+        {
+            "type": "toggle",
+            "raw": "yes",
+            "typed": [
+                "bool",
+                true
+            ]
+        },
+        {
+            "type": "toggle",
+            "raw": "no",
+            "typed": [
+                "bool",
+                false
+            ]
+        },
+        {
+            "type": "toggle",
+            "raw": "on",
+            "typed": [
+                "bool",
+                true
+            ]
+        },
+        {
+            "type": "toggle",
+            "raw": "off",
+            "typed": [
+                "bool",
+                false
+            ]
+        },
+        {
+            "type": "toggle",
+            "raw": "null",
+            "typed": [
+                "string",
+                "null"
+            ]
+        },
+        {
+            "type": "toggle",
+            "raw": "2024-02-29",
+            "typed": [
+                "string",
+                "2024-02-29"
+            ]
+        },
+        {
+            "type": "toggle",
+            "raw": "2024-02-29 13:45:00",
+            "typed": [
+                "string",
+                "2024-02-29 13:45:00"
+            ]
+        },
+        {
+            "type": "toggle",
+            "raw": "2024-02-29T13:45:00+02:00",
+            "typed": [
+                "string",
+                "2024-02-29T13:45:00+02:00"
+            ]
+        },
+        {
+            "type": "toggle",
+            "raw": "not a date",
+            "typed": [
+                "string",
+                "not a date"
+            ]
+        },
+        {
+            "type": "toggle",
+            "raw": "[\"a\",\"b\"]",
+            "typed": [
+                "string",
+                "[\"a\",\"b\"]"
+            ]
+        },
+        {
+            "type": "toggle",
+            "raw": "{\"k\":\"v\"}",
+            "typed": [
+                "string",
+                "{\"k\":\"v\"}"
+            ]
+        },
+        {
+            "type": "toggle",
+            "raw": "[1",
+            "typed": [
+                "string",
+                "[1"
+            ]
+        },
+        {
+            "type": "toggle",
+            "raw": "\"x\"",
+            "typed": [
+                "string",
+                "\"x\""
+            ]
+        },
+        {
+            "type": "toggle",
+            "raw": [
+                "a",
+                "b"
+            ],
+            "typed": [
+                "array",
+                [
+                    "a",
+                    "b"
+                ]
+            ]
+        },
+        {
+            "type": "toggle",
+            "raw": {
+                "k": "v"
+            },
+            "typed": [
+                "array",
+                {
+                    "k": "v"
+                }
+            ]
+        },
+        {
+            "type": "toggle",
+            "raw": [],
+            "typed": [
+                "array",
+                []
+            ]
+        },
+        {
+            "type": "date",
+            "raw": null,
+            "typed": [
+                "null",
+                null
+            ]
+        },
+        {
+            "type": "date",
+            "raw": "",
+            "typed": [
+                "string",
+                ""
+            ]
+        },
+        {
+            "type": "date",
+            "raw": "abc",
+            "typed": [
+                "string",
+                "abc"
+            ]
+        },
+        {
+            "type": "date",
+            "raw": "42",
+            "typed": [
+                "string",
+                "42"
+            ]
+        },
+        {
+            "type": "date",
+            "raw": "-7",
+            "typed": [
+                "datetime",
+                "1969-12-31T23:59:53+00:00"
+            ]
+        },
+        {
+            "type": "date",
+            "raw": "05",
+            "typed": [
+                "string",
+                "05"
+            ]
+        },
+        {
+            "type": "date",
+            "raw": "1.5",
+            "typed": [
+                "datetime",
+                "1970-01-01T00:00:01+00:00"
+            ]
+        },
+        {
+            "type": "date",
+            "raw": "1e3",
+            "typed": [
+                "datetime",
+                "1970-01-01T00:00:04+00:00"
+            ]
+        },
+        {
+            "type": "date",
+            "raw": " 12",
+            "typed": [
+                "datetime",
+                "1970-01-01T00:00:12+00:00"
+            ]
+        },
+        {
+            "type": "date",
+            "raw": 42,
+            "typed": [
+                "int",
+                42
+            ]
+        },
+        {
+            "type": "date",
+            "raw": 1.0,
+            "typed": [
+                "float",
+                1.0
+            ]
+        },
+        {
+            "type": "date",
+            "raw": 1.5,
+            "typed": [
+                "float",
+                1.5
+            ]
+        },
+        {
+            "type": "date",
+            "raw": -0.0,
+            "typed": [
+                "float",
+                -0.0
+            ]
+        },
+        {
+            "type": "date",
+            "raw": true,
+            "typed": [
+                "bool",
+                true
+            ]
+        },
+        {
+            "type": "date",
+            "raw": false,
+            "typed": [
+                "bool",
+                false
+            ]
+        },
+        {
+            "type": "date",
+            "raw": "1",
+            "typed": [
+                "string",
+                "1"
+            ]
+        },
+        {
+            "type": "date",
+            "raw": "0",
+            "typed": [
+                "string",
+                "0"
+            ]
+        },
+        {
+            "type": "date",
+            "raw": "true",
+            "typed": [
+                "string",
+                "true"
+            ]
+        },
+        {
+            "type": "date",
+            "raw": "false",
+            "typed": [
+                "string",
+                "false"
+            ]
+        },
+        {
+            "type": "date",
+            "raw": "yes",
+            "typed": [
+                "string",
+                "yes"
+            ]
+        },
+        {
+            "type": "date",
+            "raw": "no",
+            "typed": [
+                "string",
+                "no"
+            ]
+        },
+        {
+            "type": "date",
+            "raw": "on",
+            "typed": [
+                "string",
+                "on"
+            ]
+        },
+        {
+            "type": "date",
+            "raw": "off",
+            "typed": [
+                "string",
+                "off"
+            ]
+        },
+        {
+            "type": "date",
+            "raw": "null",
+            "typed": [
+                "string",
+                "null"
+            ]
+        },
+        {
+            "type": "date",
+            "raw": "2024-02-29",
+            "typed": [
+                "datetime",
+                "2024-02-29T00:00:00+00:00"
+            ]
+        },
+        {
+            "type": "date",
+            "raw": "2024-02-29 13:45:00",
+            "typed": [
+                "datetime",
+                "2024-02-29T13:45:00+00:00"
+            ]
+        },
+        {
+            "type": "date",
+            "raw": "2024-02-29T13:45:00+02:00",
+            "typed": [
+                "datetime",
+                "2024-02-29T11:45:00+00:00"
+            ]
+        },
+        {
+            "type": "date",
+            "raw": "not a date",
+            "typed": [
+                "string",
+                "not a date"
+            ]
+        },
+        {
+            "type": "date",
+            "raw": "[\"a\",\"b\"]",
+            "typed": [
+                "string",
+                "[\"a\",\"b\"]"
+            ]
+        },
+        {
+            "type": "date",
+            "raw": "{\"k\":\"v\"}",
+            "typed": [
+                "string",
+                "{\"k\":\"v\"}"
+            ]
+        },
+        {
+            "type": "date",
+            "raw": "[1",
+            "typed": [
+                "string",
+                "[1"
+            ]
+        },
+        {
+            "type": "date",
+            "raw": "\"x\"",
+            "typed": [
+                "string",
+                "\"x\""
+            ]
+        },
+        {
+            "type": "date",
+            "raw": [
+                "a",
+                "b"
+            ],
+            "typed": [
+                "array",
+                [
+                    "a",
+                    "b"
+                ]
+            ]
+        },
+        {
+            "type": "date",
+            "raw": {
+                "k": "v"
+            },
+            "typed": [
+                "array",
+                {
+                    "k": "v"
+                }
+            ]
+        },
+        {
+            "type": "date",
+            "raw": [],
+            "typed": [
+                "array",
+                []
+            ]
+        },
+        {
+            "type": "datetime",
+            "raw": null,
+            "typed": [
+                "null",
+                null
+            ]
+        },
+        {
+            "type": "datetime",
+            "raw": "",
+            "typed": [
+                "string",
+                ""
+            ]
+        },
+        {
+            "type": "datetime",
+            "raw": "abc",
+            "typed": [
+                "string",
+                "abc"
+            ]
+        },
+        {
+            "type": "datetime",
+            "raw": "42",
+            "typed": [
+                "string",
+                "42"
+            ]
+        },
+        {
+            "type": "datetime",
+            "raw": "-7",
+            "typed": [
+                "datetime",
+                "1969-12-31T23:59:53+00:00"
+            ]
+        },
+        {
+            "type": "datetime",
+            "raw": "05",
+            "typed": [
+                "string",
+                "05"
+            ]
+        },
+        {
+            "type": "datetime",
+            "raw": "1.5",
+            "typed": [
+                "datetime",
+                "1970-01-01T00:00:01+00:00"
+            ]
+        },
+        {
+            "type": "datetime",
+            "raw": "1e3",
+            "typed": [
+                "datetime",
+                "1970-01-01T00:00:04+00:00"
+            ]
+        },
+        {
+            "type": "datetime",
+            "raw": " 12",
+            "typed": [
+                "datetime",
+                "1970-01-01T00:00:12+00:00"
+            ]
+        },
+        {
+            "type": "datetime",
+            "raw": 42,
+            "typed": [
+                "int",
+                42
+            ]
+        },
+        {
+            "type": "datetime",
+            "raw": 1.0,
+            "typed": [
+                "float",
+                1.0
+            ]
+        },
+        {
+            "type": "datetime",
+            "raw": 1.5,
+            "typed": [
+                "float",
+                1.5
+            ]
+        },
+        {
+            "type": "datetime",
+            "raw": -0.0,
+            "typed": [
+                "float",
+                -0.0
+            ]
+        },
+        {
+            "type": "datetime",
+            "raw": true,
+            "typed": [
+                "bool",
+                true
+            ]
+        },
+        {
+            "type": "datetime",
+            "raw": false,
+            "typed": [
+                "bool",
+                false
+            ]
+        },
+        {
+            "type": "datetime",
+            "raw": "1",
+            "typed": [
+                "string",
+                "1"
+            ]
+        },
+        {
+            "type": "datetime",
+            "raw": "0",
+            "typed": [
+                "string",
+                "0"
+            ]
+        },
+        {
+            "type": "datetime",
+            "raw": "true",
+            "typed": [
+                "string",
+                "true"
+            ]
+        },
+        {
+            "type": "datetime",
+            "raw": "false",
+            "typed": [
+                "string",
+                "false"
+            ]
+        },
+        {
+            "type": "datetime",
+            "raw": "yes",
+            "typed": [
+                "string",
+                "yes"
+            ]
+        },
+        {
+            "type": "datetime",
+            "raw": "no",
+            "typed": [
+                "string",
+                "no"
+            ]
+        },
+        {
+            "type": "datetime",
+            "raw": "on",
+            "typed": [
+                "string",
+                "on"
+            ]
+        },
+        {
+            "type": "datetime",
+            "raw": "off",
+            "typed": [
+                "string",
+                "off"
+            ]
+        },
+        {
+            "type": "datetime",
+            "raw": "null",
+            "typed": [
+                "string",
+                "null"
+            ]
+        },
+        {
+            "type": "datetime",
+            "raw": "2024-02-29",
+            "typed": [
+                "datetime",
+                "2024-02-29T00:00:00+00:00"
+            ]
+        },
+        {
+            "type": "datetime",
+            "raw": "2024-02-29 13:45:00",
+            "typed": [
+                "datetime",
+                "2024-02-29T13:45:00+00:00"
+            ]
+        },
+        {
+            "type": "datetime",
+            "raw": "2024-02-29T13:45:00+02:00",
+            "typed": [
+                "datetime",
+                "2024-02-29T11:45:00+00:00"
+            ]
+        },
+        {
+            "type": "datetime",
+            "raw": "not a date",
+            "typed": [
+                "string",
+                "not a date"
+            ]
+        },
+        {
+            "type": "datetime",
+            "raw": "[\"a\",\"b\"]",
+            "typed": [
+                "string",
+                "[\"a\",\"b\"]"
+            ]
+        },
+        {
+            "type": "datetime",
+            "raw": "{\"k\":\"v\"}",
+            "typed": [
+                "string",
+                "{\"k\":\"v\"}"
+            ]
+        },
+        {
+            "type": "datetime",
+            "raw": "[1",
+            "typed": [
+                "string",
+                "[1"
+            ]
+        },
+        {
+            "type": "datetime",
+            "raw": "\"x\"",
+            "typed": [
+                "string",
+                "\"x\""
+            ]
+        },
+        {
+            "type": "datetime",
+            "raw": [
+                "a",
+                "b"
+            ],
+            "typed": [
+                "array",
+                [
+                    "a",
+                    "b"
+                ]
+            ]
+        },
+        {
+            "type": "datetime",
+            "raw": {
+                "k": "v"
+            },
+            "typed": [
+                "array",
+                {
+                    "k": "v"
+                }
+            ]
+        },
+        {
+            "type": "datetime",
+            "raw": [],
+            "typed": [
+                "array",
+                []
+            ]
+        },
+        {
+            "type": "multiselect",
+            "raw": null,
+            "typed": [
+                "null",
+                null
+            ]
+        },
+        {
+            "type": "multiselect",
+            "raw": "",
+            "typed": [
+                "string",
+                ""
+            ]
+        },
+        {
+            "type": "multiselect",
+            "raw": "abc",
+            "typed": [
+                "string",
+                "abc"
+            ]
+        },
+        {
+            "type": "multiselect",
+            "raw": "42",
+            "typed": [
+                "string",
+                "42"
+            ]
+        },
+        {
+            "type": "multiselect",
+            "raw": "-7",
+            "typed": [
+                "string",
+                "-7"
+            ]
+        },
+        {
+            "type": "multiselect",
+            "raw": "05",
+            "typed": [
+                "string",
+                "05"
+            ]
+        },
+        {
+            "type": "multiselect",
+            "raw": "1.5",
+            "typed": [
+                "string",
+                "1.5"
+            ]
+        },
+        {
+            "type": "multiselect",
+            "raw": "1e3",
+            "typed": [
+                "string",
+                "1e3"
+            ]
+        },
+        {
+            "type": "multiselect",
+            "raw": " 12",
+            "typed": [
+                "string",
+                " 12"
+            ]
+        },
+        {
+            "type": "multiselect",
+            "raw": 42,
+            "typed": [
+                "int",
+                42
+            ]
+        },
+        {
+            "type": "multiselect",
+            "raw": 1.0,
+            "typed": [
+                "float",
+                1.0
+            ]
+        },
+        {
+            "type": "multiselect",
+            "raw": 1.5,
+            "typed": [
+                "float",
+                1.5
+            ]
+        },
+        {
+            "type": "multiselect",
+            "raw": -0.0,
+            "typed": [
+                "float",
+                -0.0
+            ]
+        },
+        {
+            "type": "multiselect",
+            "raw": true,
+            "typed": [
+                "bool",
+                true
+            ]
+        },
+        {
+            "type": "multiselect",
+            "raw": false,
+            "typed": [
+                "bool",
+                false
+            ]
+        },
+        {
+            "type": "multiselect",
+            "raw": "1",
+            "typed": [
+                "string",
+                "1"
+            ]
+        },
+        {
+            "type": "multiselect",
+            "raw": "0",
+            "typed": [
+                "string",
+                "0"
+            ]
+        },
+        {
+            "type": "multiselect",
+            "raw": "true",
+            "typed": [
+                "string",
+                "true"
+            ]
+        },
+        {
+            "type": "multiselect",
+            "raw": "false",
+            "typed": [
+                "string",
+                "false"
+            ]
+        },
+        {
+            "type": "multiselect",
+            "raw": "yes",
+            "typed": [
+                "string",
+                "yes"
+            ]
+        },
+        {
+            "type": "multiselect",
+            "raw": "no",
+            "typed": [
+                "string",
+                "no"
+            ]
+        },
+        {
+            "type": "multiselect",
+            "raw": "on",
+            "typed": [
+                "string",
+                "on"
+            ]
+        },
+        {
+            "type": "multiselect",
+            "raw": "off",
+            "typed": [
+                "string",
+                "off"
+            ]
+        },
+        {
+            "type": "multiselect",
+            "raw": "null",
+            "typed": [
+                "string",
+                "null"
+            ]
+        },
+        {
+            "type": "multiselect",
+            "raw": "2024-02-29",
+            "typed": [
+                "string",
+                "2024-02-29"
+            ]
+        },
+        {
+            "type": "multiselect",
+            "raw": "2024-02-29 13:45:00",
+            "typed": [
+                "string",
+                "2024-02-29 13:45:00"
+            ]
+        },
+        {
+            "type": "multiselect",
+            "raw": "2024-02-29T13:45:00+02:00",
+            "typed": [
+                "string",
+                "2024-02-29T13:45:00+02:00"
+            ]
+        },
+        {
+            "type": "multiselect",
+            "raw": "not a date",
+            "typed": [
+                "string",
+                "not a date"
+            ]
+        },
+        {
+            "type": "multiselect",
+            "raw": "[\"a\",\"b\"]",
+            "typed": [
+                "array",
+                [
+                    "a",
+                    "b"
+                ]
+            ]
+        },
+        {
+            "type": "multiselect",
+            "raw": "{\"k\":\"v\"}",
+            "typed": [
+                "array",
+                {
+                    "k": "v"
+                }
+            ]
+        },
+        {
+            "type": "multiselect",
+            "raw": "[1",
+            "typed": [
+                "string",
+                "[1"
+            ]
+        },
+        {
+            "type": "multiselect",
+            "raw": "\"x\"",
+            "typed": [
+                "string",
+                "\"x\""
+            ]
+        },
+        {
+            "type": "multiselect",
+            "raw": [
+                "a",
+                "b"
+            ],
+            "typed": [
+                "array",
+                [
+                    "a",
+                    "b"
+                ]
+            ]
+        },
+        {
+            "type": "multiselect",
+            "raw": {
+                "k": "v"
+            },
+            "typed": [
+                "array",
+                {
+                    "k": "v"
+                }
+            ]
+        },
+        {
+            "type": "multiselect",
+            "raw": [],
+            "typed": [
+                "array",
+                []
+            ]
+        },
+        {
+            "type": "tags",
+            "raw": null,
+            "typed": [
+                "null",
+                null
+            ]
+        },
+        {
+            "type": "tags",
+            "raw": "",
+            "typed": [
+                "string",
+                ""
+            ]
+        },
+        {
+            "type": "tags",
+            "raw": "abc",
+            "typed": [
+                "string",
+                "abc"
+            ]
+        },
+        {
+            "type": "tags",
+            "raw": "42",
+            "typed": [
+                "string",
+                "42"
+            ]
+        },
+        {
+            "type": "tags",
+            "raw": "-7",
+            "typed": [
+                "string",
+                "-7"
+            ]
+        },
+        {
+            "type": "tags",
+            "raw": "05",
+            "typed": [
+                "string",
+                "05"
+            ]
+        },
+        {
+            "type": "tags",
+            "raw": "1.5",
+            "typed": [
+                "string",
+                "1.5"
+            ]
+        },
+        {
+            "type": "tags",
+            "raw": "1e3",
+            "typed": [
+                "string",
+                "1e3"
+            ]
+        },
+        {
+            "type": "tags",
+            "raw": " 12",
+            "typed": [
+                "string",
+                " 12"
+            ]
+        },
+        {
+            "type": "tags",
+            "raw": 42,
+            "typed": [
+                "int",
+                42
+            ]
+        },
+        {
+            "type": "tags",
+            "raw": 1.0,
+            "typed": [
+                "float",
+                1.0
+            ]
+        },
+        {
+            "type": "tags",
+            "raw": 1.5,
+            "typed": [
+                "float",
+                1.5
+            ]
+        },
+        {
+            "type": "tags",
+            "raw": -0.0,
+            "typed": [
+                "float",
+                -0.0
+            ]
+        },
+        {
+            "type": "tags",
+            "raw": true,
+            "typed": [
+                "bool",
+                true
+            ]
+        },
+        {
+            "type": "tags",
+            "raw": false,
+            "typed": [
+                "bool",
+                false
+            ]
+        },
+        {
+            "type": "tags",
+            "raw": "1",
+            "typed": [
+                "string",
+                "1"
+            ]
+        },
+        {
+            "type": "tags",
+            "raw": "0",
+            "typed": [
+                "string",
+                "0"
+            ]
+        },
+        {
+            "type": "tags",
+            "raw": "true",
+            "typed": [
+                "string",
+                "true"
+            ]
+        },
+        {
+            "type": "tags",
+            "raw": "false",
+            "typed": [
+                "string",
+                "false"
+            ]
+        },
+        {
+            "type": "tags",
+            "raw": "yes",
+            "typed": [
+                "string",
+                "yes"
+            ]
+        },
+        {
+            "type": "tags",
+            "raw": "no",
+            "typed": [
+                "string",
+                "no"
+            ]
+        },
+        {
+            "type": "tags",
+            "raw": "on",
+            "typed": [
+                "string",
+                "on"
+            ]
+        },
+        {
+            "type": "tags",
+            "raw": "off",
+            "typed": [
+                "string",
+                "off"
+            ]
+        },
+        {
+            "type": "tags",
+            "raw": "null",
+            "typed": [
+                "string",
+                "null"
+            ]
+        },
+        {
+            "type": "tags",
+            "raw": "2024-02-29",
+            "typed": [
+                "string",
+                "2024-02-29"
+            ]
+        },
+        {
+            "type": "tags",
+            "raw": "2024-02-29 13:45:00",
+            "typed": [
+                "string",
+                "2024-02-29 13:45:00"
+            ]
+        },
+        {
+            "type": "tags",
+            "raw": "2024-02-29T13:45:00+02:00",
+            "typed": [
+                "string",
+                "2024-02-29T13:45:00+02:00"
+            ]
+        },
+        {
+            "type": "tags",
+            "raw": "not a date",
+            "typed": [
+                "string",
+                "not a date"
+            ]
+        },
+        {
+            "type": "tags",
+            "raw": "[\"a\",\"b\"]",
+            "typed": [
+                "array",
+                [
+                    "a",
+                    "b"
+                ]
+            ]
+        },
+        {
+            "type": "tags",
+            "raw": "{\"k\":\"v\"}",
+            "typed": [
+                "array",
+                {
+                    "k": "v"
+                }
+            ]
+        },
+        {
+            "type": "tags",
+            "raw": "[1",
+            "typed": [
+                "string",
+                "[1"
+            ]
+        },
+        {
+            "type": "tags",
+            "raw": "\"x\"",
+            "typed": [
+                "string",
+                "\"x\""
+            ]
+        },
+        {
+            "type": "tags",
+            "raw": [
+                "a",
+                "b"
+            ],
+            "typed": [
+                "array",
+                [
+                    "a",
+                    "b"
+                ]
+            ]
+        },
+        {
+            "type": "tags",
+            "raw": {
+                "k": "v"
+            },
+            "typed": [
+                "array",
+                {
+                    "k": "v"
+                }
+            ]
+        },
+        {
+            "type": "tags",
+            "raw": [],
+            "typed": [
+                "array",
+                []
+            ]
+        },
+        {
+            "type": "time",
+            "raw": null,
+            "typed": [
+                "null",
+                null
+            ]
+        },
+        {
+            "type": "time",
+            "raw": "",
+            "typed": [
+                "string",
+                ""
+            ]
+        },
+        {
+            "type": "time",
+            "raw": "abc",
+            "typed": [
+                "string",
+                "abc"
+            ]
+        },
+        {
+            "type": "time",
+            "raw": "42",
+            "typed": [
+                "string",
+                "42"
+            ]
+        },
+        {
+            "type": "time",
+            "raw": "-7",
+            "typed": [
+                "string",
+                "-7"
+            ]
+        },
+        {
+            "type": "time",
+            "raw": "05",
+            "typed": [
+                "string",
+                "05"
+            ]
+        },
+        {
+            "type": "time",
+            "raw": "1.5",
+            "typed": [
+                "string",
+                "1.5"
+            ]
+        },
+        {
+            "type": "time",
+            "raw": "1e3",
+            "typed": [
+                "string",
+                "1e3"
+            ]
+        },
+        {
+            "type": "time",
+            "raw": " 12",
+            "typed": [
+                "string",
+                " 12"
+            ]
+        },
+        {
+            "type": "time",
+            "raw": 42,
+            "typed": [
+                "int",
+                42
+            ]
+        },
+        {
+            "type": "time",
+            "raw": 1.0,
+            "typed": [
+                "float",
+                1.0
+            ]
+        },
+        {
+            "type": "time",
+            "raw": 1.5,
+            "typed": [
+                "float",
+                1.5
+            ]
+        },
+        {
+            "type": "time",
+            "raw": -0.0,
+            "typed": [
+                "float",
+                -0.0
+            ]
+        },
+        {
+            "type": "time",
+            "raw": true,
+            "typed": [
+                "bool",
+                true
+            ]
+        },
+        {
+            "type": "time",
+            "raw": false,
+            "typed": [
+                "bool",
+                false
+            ]
+        },
+        {
+            "type": "time",
+            "raw": "1",
+            "typed": [
+                "string",
+                "1"
+            ]
+        },
+        {
+            "type": "time",
+            "raw": "0",
+            "typed": [
+                "string",
+                "0"
+            ]
+        },
+        {
+            "type": "time",
+            "raw": "true",
+            "typed": [
+                "string",
+                "true"
+            ]
+        },
+        {
+            "type": "time",
+            "raw": "false",
+            "typed": [
+                "string",
+                "false"
+            ]
+        },
+        {
+            "type": "time",
+            "raw": "yes",
+            "typed": [
+                "string",
+                "yes"
+            ]
+        },
+        {
+            "type": "time",
+            "raw": "no",
+            "typed": [
+                "string",
+                "no"
+            ]
+        },
+        {
+            "type": "time",
+            "raw": "on",
+            "typed": [
+                "string",
+                "on"
+            ]
+        },
+        {
+            "type": "time",
+            "raw": "off",
+            "typed": [
+                "string",
+                "off"
+            ]
+        },
+        {
+            "type": "time",
+            "raw": "null",
+            "typed": [
+                "string",
+                "null"
+            ]
+        },
+        {
+            "type": "time",
+            "raw": "2024-02-29",
+            "typed": [
+                "string",
+                "2024-02-29"
+            ]
+        },
+        {
+            "type": "time",
+            "raw": "2024-02-29 13:45:00",
+            "typed": [
+                "string",
+                "2024-02-29 13:45:00"
+            ]
+        },
+        {
+            "type": "time",
+            "raw": "2024-02-29T13:45:00+02:00",
+            "typed": [
+                "string",
+                "2024-02-29T13:45:00+02:00"
+            ]
+        },
+        {
+            "type": "time",
+            "raw": "not a date",
+            "typed": [
+                "string",
+                "not a date"
+            ]
+        },
+        {
+            "type": "time",
+            "raw": "[\"a\",\"b\"]",
+            "typed": [
+                "string",
+                "[\"a\",\"b\"]"
+            ]
+        },
+        {
+            "type": "time",
+            "raw": "{\"k\":\"v\"}",
+            "typed": [
+                "string",
+                "{\"k\":\"v\"}"
+            ]
+        },
+        {
+            "type": "time",
+            "raw": "[1",
+            "typed": [
+                "string",
+                "[1"
+            ]
+        },
+        {
+            "type": "time",
+            "raw": "\"x\"",
+            "typed": [
+                "string",
+                "\"x\""
+            ]
+        },
+        {
+            "type": "time",
+            "raw": [
+                "a",
+                "b"
+            ],
+            "typed": [
+                "array",
+                [
+                    "a",
+                    "b"
+                ]
+            ]
+        },
+        {
+            "type": "time",
+            "raw": {
+                "k": "v"
+            },
+            "typed": [
+                "array",
+                {
+                    "k": "v"
+                }
+            ]
+        },
+        {
+            "type": "time",
+            "raw": [],
+            "typed": [
+                "array",
+                []
+            ]
+        },
+        {
+            "type": "unknown",
+            "raw": null,
+            "typed": [
+                "null",
+                null
+            ]
+        },
+        {
+            "type": "unknown",
+            "raw": "",
+            "typed": [
+                "string",
+                ""
+            ]
+        },
+        {
+            "type": "unknown",
+            "raw": "abc",
+            "typed": [
+                "string",
+                "abc"
+            ]
+        },
+        {
+            "type": "unknown",
+            "raw": "42",
+            "typed": [
+                "string",
+                "42"
+            ]
+        },
+        {
+            "type": "unknown",
+            "raw": "-7",
+            "typed": [
+                "string",
+                "-7"
+            ]
+        },
+        {
+            "type": "unknown",
+            "raw": "05",
+            "typed": [
+                "string",
+                "05"
+            ]
+        },
+        {
+            "type": "unknown",
+            "raw": "1.5",
+            "typed": [
+                "string",
+                "1.5"
+            ]
+        },
+        {
+            "type": "unknown",
+            "raw": "1e3",
+            "typed": [
+                "string",
+                "1e3"
+            ]
+        },
+        {
+            "type": "unknown",
+            "raw": " 12",
+            "typed": [
+                "string",
+                " 12"
+            ]
+        },
+        {
+            "type": "unknown",
+            "raw": 42,
+            "typed": [
+                "int",
+                42
+            ]
+        },
+        {
+            "type": "unknown",
+            "raw": 1.0,
+            "typed": [
+                "float",
+                1.0
+            ]
+        },
+        {
+            "type": "unknown",
+            "raw": 1.5,
+            "typed": [
+                "float",
+                1.5
+            ]
+        },
+        {
+            "type": "unknown",
+            "raw": -0.0,
+            "typed": [
+                "float",
+                -0.0
+            ]
+        },
+        {
+            "type": "unknown",
+            "raw": true,
+            "typed": [
+                "bool",
+                true
+            ]
+        },
+        {
+            "type": "unknown",
+            "raw": false,
+            "typed": [
+                "bool",
+                false
+            ]
+        },
+        {
+            "type": "unknown",
+            "raw": "1",
+            "typed": [
+                "string",
+                "1"
+            ]
+        },
+        {
+            "type": "unknown",
+            "raw": "0",
+            "typed": [
+                "string",
+                "0"
+            ]
+        },
+        {
+            "type": "unknown",
+            "raw": "true",
+            "typed": [
+                "string",
+                "true"
+            ]
+        },
+        {
+            "type": "unknown",
+            "raw": "false",
+            "typed": [
+                "string",
+                "false"
+            ]
+        },
+        {
+            "type": "unknown",
+            "raw": "yes",
+            "typed": [
+                "string",
+                "yes"
+            ]
+        },
+        {
+            "type": "unknown",
+            "raw": "no",
+            "typed": [
+                "string",
+                "no"
+            ]
+        },
+        {
+            "type": "unknown",
+            "raw": "on",
+            "typed": [
+                "string",
+                "on"
+            ]
+        },
+        {
+            "type": "unknown",
+            "raw": "off",
+            "typed": [
+                "string",
+                "off"
+            ]
+        },
+        {
+            "type": "unknown",
+            "raw": "null",
+            "typed": [
+                "string",
+                "null"
+            ]
+        },
+        {
+            "type": "unknown",
+            "raw": "2024-02-29",
+            "typed": [
+                "string",
+                "2024-02-29"
+            ]
+        },
+        {
+            "type": "unknown",
+            "raw": "2024-02-29 13:45:00",
+            "typed": [
+                "string",
+                "2024-02-29 13:45:00"
+            ]
+        },
+        {
+            "type": "unknown",
+            "raw": "2024-02-29T13:45:00+02:00",
+            "typed": [
+                "string",
+                "2024-02-29T13:45:00+02:00"
+            ]
+        },
+        {
+            "type": "unknown",
+            "raw": "not a date",
+            "typed": [
+                "string",
+                "not a date"
+            ]
+        },
+        {
+            "type": "unknown",
+            "raw": "[\"a\",\"b\"]",
+            "typed": [
+                "string",
+                "[\"a\",\"b\"]"
+            ]
+        },
+        {
+            "type": "unknown",
+            "raw": "{\"k\":\"v\"}",
+            "typed": [
+                "string",
+                "{\"k\":\"v\"}"
+            ]
+        },
+        {
+            "type": "unknown",
+            "raw": "[1",
+            "typed": [
+                "string",
+                "[1"
+            ]
+        },
+        {
+            "type": "unknown",
+            "raw": "\"x\"",
+            "typed": [
+                "string",
+                "\"x\""
+            ]
+        },
+        {
+            "type": "unknown",
+            "raw": [
+                "a",
+                "b"
+            ],
+            "typed": [
+                "array",
+                [
+                    "a",
+                    "b"
+                ]
+            ]
+        },
+        {
+            "type": "unknown",
+            "raw": {
+                "k": "v"
+            },
+            "typed": [
+                "array",
+                {
+                    "k": "v"
+                }
+            ]
+        },
+        {
+            "type": "unknown",
+            "raw": [],
+            "typed": [
+                "array",
+                []
+            ]
+        }
+    ]
+}
