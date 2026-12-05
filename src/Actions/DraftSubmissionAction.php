@@ -99,7 +99,9 @@ final readonly class DraftSubmissionAction
         }
 
         $aggregateModel = FormSubmissionModel::class();
-        $aggregate = $aggregateModel::query()->where('uuid', $uuid)->first();
+        // Locked, so a second resume of the same draft waits for this one to commit instead of
+        // clearing and inserting alongside it (two rows per field).
+        $aggregate = $aggregateModel::query()->where('uuid', $uuid)->lockForUpdate()->first();
 
         $foreignAggregate = $aggregate !== null && (
             ! $aggregate->isDraft()
