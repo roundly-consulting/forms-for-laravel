@@ -2541,6 +2541,2726 @@
             }
         },
         {
+            "name": "accepted if",
+            "fields": [
+                {
+                    "key": "b",
+                    "name": "Other"
+                },
+                {
+                    "key": "a",
+                    "validations": [
+                        "accepted_if:f.g1.b,yes"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "no",
+                        "b": "yes"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be accepted when f.g1.b is yes."
+                ]
+            }
+        },
+        {
+            "name": "accepted if other",
+            "fields": [
+                {
+                    "key": "b",
+                    "name": "Other"
+                },
+                {
+                    "key": "a",
+                    "validations": [
+                        "accepted_if:f.g1.b,yes"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "no",
+                        "b": "no"
+                    }
+                }
+            },
+            "validated": {
+                "f": {
+                    "g1": {
+                        "a": "no"
+                    }
+                }
+            }
+        },
+        {
+            "name": "declined",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "declined"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "yes"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be declined."
+                ]
+            }
+        },
+        {
+            "name": "declined ok",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "declined"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "off"
+                    }
+                }
+            },
+            "validated": {
+                "f": {
+                    "g1": {
+                        "a": "off"
+                    }
+                }
+            }
+        },
+        {
+            "name": "declined if",
+            "fields": [
+                {
+                    "key": "b",
+                    "name": "Other"
+                },
+                {
+                    "key": "a",
+                    "validations": [
+                        "declined_if:f.g1.b,yes"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "on",
+                        "b": "yes"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be declined when f.g1.b is yes."
+                ]
+            }
+        },
+        {
+            "name": "ascii",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "ascii"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "čaj"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must only contain single-byte alphanumeric characters and symbols."
+                ]
+            }
+        },
+        {
+            "name": "ascii ok",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "ascii"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "tea"
+                    }
+                }
+            },
+            "validated": {
+                "f": {
+                    "g1": {
+                        "a": "tea"
+                    }
+                }
+            }
+        },
+        {
+            "name": "alpha",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "alpha"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "ab1"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must only contain letters."
+                ]
+            }
+        },
+        {
+            "name": "alpha unicode ok",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "alpha"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "čaj"
+                    }
+                }
+            },
+            "validated": {
+                "f": {
+                    "g1": {
+                        "a": "čaj"
+                    }
+                }
+            }
+        },
+        {
+            "name": "alpha ascii",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "alpha:ascii"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "čaj"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must only contain letters."
+                ]
+            }
+        },
+        {
+            "name": "alpha num ascii",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "alpha_num:ascii"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "č1"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must only contain letters and numbers."
+                ]
+            }
+        },
+        {
+            "name": "alpha dash ok",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "alpha_dash"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "a-b_c1"
+                    }
+                }
+            },
+            "validated": {
+                "f": {
+                    "g1": {
+                        "a": "a-b_c1"
+                    }
+                }
+            }
+        },
+        {
+            "name": "after or equal",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "after_or_equal:2024-01-02"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "2024-01-01"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be a date after or equal to 2024-01-02."
+                ]
+            }
+        },
+        {
+            "name": "before",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "before:2024-01-01"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "2024-01-02"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be a date before 2024-01-01."
+                ]
+            }
+        },
+        {
+            "name": "date equals",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "date_equals:2024-01-01"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "2024-01-02"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be a date equal to 2024-01-01."
+                ]
+            }
+        },
+        {
+            "name": "date format many",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "date_format:Y-m-d,d.m.Y"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "29.02.2024"
+                    }
+                }
+            },
+            "validated": {
+                "f": {
+                    "g1": {
+                        "a": "29.02.2024"
+                    }
+                }
+            }
+        },
+        {
+            "name": "array keys",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "array:x"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": {
+                            "x": 1,
+                            "y": 2
+                        }
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be an array."
+                ]
+            }
+        },
+        {
+            "name": "array keys ok",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "array:x,y"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": {
+                            "x": 1,
+                            "y": 2
+                        }
+                    }
+                }
+            },
+            "validated": {
+                "f": {
+                    "g1": {
+                        "a": {
+                            "x": 1,
+                            "y": 2
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "name": "required array keys",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "required_array_keys:x,y"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": {
+                            "x": 1
+                        }
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must contain entries for: x, y."
+                ]
+            }
+        },
+        {
+            "name": "list ok",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "list"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": [
+                            "a",
+                            "b"
+                        ]
+                    }
+                }
+            },
+            "validated": {
+                "f": {
+                    "g1": {
+                        "a": [
+                            "a",
+                            "b"
+                        ]
+                    }
+                }
+            }
+        },
+        {
+            "name": "contains",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "array",
+                        "contains:x"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": [
+                            "y"
+                        ]
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field is missing a required value."
+                ]
+            }
+        },
+        {
+            "name": "doesnt contain",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "array",
+                        "doesnt_contain:x"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": [
+                            "x"
+                        ]
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must not contain any of the following: x."
+                ]
+            }
+        },
+        {
+            "name": "decimal",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "decimal:2"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "1.5"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must have 2 decimal places."
+                ]
+            }
+        },
+        {
+            "name": "decimal ok",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "decimal:2"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "1.50"
+                    }
+                }
+            },
+            "validated": {
+                "f": {
+                    "g1": {
+                        "a": "1.50"
+                    }
+                }
+            }
+        },
+        {
+            "name": "decimal range",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "decimal:1,3"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "1.2345"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must have 1-3 decimal places."
+                ]
+            }
+        },
+        {
+            "name": "max digits",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "max_digits:3"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "12345"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must not have more than 3 digits."
+                ]
+            }
+        },
+        {
+            "name": "min digits",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "min_digits:3"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "12"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must have at least 3 digits."
+                ]
+            }
+        },
+        {
+            "name": "distinct",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "multiselect",
+                    "validations": [
+                        "array",
+                        "distinct"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": [
+                            "a",
+                            "a"
+                        ]
+                    }
+                }
+            },
+            "validated": {
+                "f": {
+                    "g1": {
+                        "a": [
+                            "a",
+                            "a"
+                        ]
+                    }
+                }
+            }
+        },
+        {
+            "name": "email filter",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "email:filter"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "ann@localhost"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be a valid email address."
+                ]
+            }
+        },
+        {
+            "name": "email rfc ok",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "email:rfc"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "ann@example.com"
+                    }
+                }
+            },
+            "validated": {
+                "f": {
+                    "g1": {
+                        "a": "ann@example.com"
+                    }
+                }
+            }
+        },
+        {
+            "name": "encoding",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "encoding:utf-8"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "abc"
+                    }
+                }
+            },
+            "validated": {
+                "f": {
+                    "g1": {
+                        "a": "abc"
+                    }
+                }
+            }
+        },
+        {
+            "name": "exists",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "exists:forms,key"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "zzz"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The selected A is invalid."
+                ]
+            }
+        },
+        {
+            "name": "exists ok",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "exists:forms,key"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "f"
+                    }
+                }
+            },
+            "validated": {
+                "f": {
+                    "g1": {
+                        "a": "f"
+                    }
+                }
+            }
+        },
+        {
+            "name": "unique",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "unique:forms,key"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "f"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A has already been taken."
+                ]
+            }
+        },
+        {
+            "name": "unique ok",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "unique:forms,key"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "zzz"
+                    }
+                }
+            },
+            "validated": {
+                "f": {
+                    "g1": {
+                        "a": "zzz"
+                    }
+                }
+            }
+        },
+        {
+            "name": "filled",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "filled"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": ""
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must have a value."
+                ]
+            }
+        },
+        {
+            "name": "gt number",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "integer",
+                        "gt:5"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": 3
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be greater than 5."
+                ]
+            }
+        },
+        {
+            "name": "lt field",
+            "fields": [
+                {
+                    "key": "b",
+                    "name": "Other"
+                },
+                {
+                    "key": "a",
+                    "validations": [
+                        "integer",
+                        "lt:f.g1.b"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": 9,
+                        "b": 3
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be less than 3."
+                ]
+            }
+        },
+        {
+            "name": "gte field",
+            "fields": [
+                {
+                    "key": "b",
+                    "name": "Other"
+                },
+                {
+                    "key": "a",
+                    "validations": [
+                        "integer",
+                        "gte:f.g1.b"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": 2,
+                        "b": 3
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be greater than or equal to 3."
+                ]
+            }
+        },
+        {
+            "name": "lte field",
+            "fields": [
+                {
+                    "key": "b",
+                    "name": "Other"
+                },
+                {
+                    "key": "a",
+                    "validations": [
+                        "integer",
+                        "lte:f.g1.b"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": 4,
+                        "b": 3
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be less than or equal to 3."
+                ]
+            }
+        },
+        {
+            "name": "gt string field",
+            "fields": [
+                {
+                    "key": "b",
+                    "name": "Other"
+                },
+                {
+                    "key": "a",
+                    "validations": [
+                        "gt:f.g1.b"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "ab",
+                        "b": "abc"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be greater than 3 characters."
+                ]
+            }
+        },
+        {
+            "name": "uppercase",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "uppercase"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "Ab"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be uppercase."
+                ]
+            }
+        },
+        {
+            "name": "hex color",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "hex_color"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "#zzz"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be a valid hexadecimal color."
+                ]
+            }
+        },
+        {
+            "name": "hex color ok",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "hex_color"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "#fff"
+                    }
+                }
+            },
+            "validated": {
+                "f": {
+                    "g1": {
+                        "a": "#fff"
+                    }
+                }
+            }
+        },
+        {
+            "name": "in array",
+            "fields": [
+                {
+                    "key": "b",
+                    "name": "Other"
+                },
+                {
+                    "key": "a",
+                    "validations": [
+                        "in_array:f.g1.b.*"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "x",
+                        "b": [
+                            "y",
+                            "z"
+                        ]
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must exist in f.g1.b.*."
+                ]
+            }
+        },
+        {
+            "name": "in array keys",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "in_array_keys:x"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": {
+                            "y": 1
+                        }
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must contain at least one of the following keys: x."
+                ]
+            }
+        },
+        {
+            "name": "ip",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "ip"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "999.1.1.1"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be a valid IP address."
+                ]
+            }
+        },
+        {
+            "name": "ipv4",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "ipv4"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "::1"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be a valid IPv4 address."
+                ]
+            }
+        },
+        {
+            "name": "ipv6",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "ipv6"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "1.2.3.4"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be a valid IPv6 address."
+                ]
+            }
+        },
+        {
+            "name": "mac address",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "mac_address"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "zz"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be a valid MAC address."
+                ]
+            }
+        },
+        {
+            "name": "json",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "json"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "{bad"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be a valid JSON string."
+                ]
+            }
+        },
+        {
+            "name": "json ok",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "json"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "{\"a\":1}"
+                    }
+                }
+            },
+            "validated": {
+                "f": {
+                    "g1": {
+                        "a": "{\"a\":1}"
+                    }
+                }
+            }
+        },
+        {
+            "name": "missing",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "missing"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "x"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be missing."
+                ]
+            }
+        },
+        {
+            "name": "missing if",
+            "fields": [
+                {
+                    "key": "b",
+                    "name": "Other"
+                },
+                {
+                    "key": "a",
+                    "validations": [
+                        "missing_if:f.g1.b,x"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "y",
+                        "b": "x"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be missing when f.g1.b is x."
+                ]
+            }
+        },
+        {
+            "name": "missing unless",
+            "fields": [
+                {
+                    "key": "b",
+                    "name": "Other"
+                },
+                {
+                    "key": "a",
+                    "validations": [
+                        "missing_unless:f.g1.b,x"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "y",
+                        "b": "z"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be missing unless f.g1.b is x."
+                ]
+            }
+        },
+        {
+            "name": "missing with",
+            "fields": [
+                {
+                    "key": "b",
+                    "name": "Other"
+                },
+                {
+                    "key": "a",
+                    "validations": [
+                        "missing_with:f.g1.b"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "y",
+                        "b": "z"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be missing when f.g1.b is present."
+                ]
+            }
+        },
+        {
+            "name": "missing with all",
+            "fields": [
+                {
+                    "key": "b",
+                    "name": "Other"
+                },
+                {
+                    "key": "a",
+                    "validations": [
+                        "missing_with_all:f.g1.b"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "y",
+                        "b": "z"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be missing when f.g1.b are present."
+                ]
+            }
+        },
+        {
+            "name": "multiple of",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "multiple_of:5"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": 12
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be a multiple of 5."
+                ]
+            }
+        },
+        {
+            "name": "multiple of ok",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "multiple_of:0.5"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "2.5"
+                    }
+                }
+            },
+            "validated": {
+                "f": {
+                    "g1": {
+                        "a": "2.5"
+                    }
+                }
+            }
+        },
+        {
+            "name": "present",
+            "fields": [
+                {
+                    "key": "a",
+                    "validations": [
+                        "present"
+                    ]
+                }
+            ],
+            "payload": [],
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be present."
+                ]
+            }
+        },
+        {
+            "name": "present if",
+            "fields": [
+                {
+                    "key": "b",
+                    "name": "Other"
+                },
+                {
+                    "key": "a",
+                    "validations": [
+                        "present_if:f.g1.b,x"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "b": "x"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be present when f.g1.b is x."
+                ]
+            }
+        },
+        {
+            "name": "present unless",
+            "fields": [
+                {
+                    "key": "b",
+                    "name": "Other"
+                },
+                {
+                    "key": "a",
+                    "validations": [
+                        "present_unless:f.g1.b,x"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "b": "y"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be present unless f.g1.b is x."
+                ]
+            }
+        },
+        {
+            "name": "present with",
+            "fields": [
+                {
+                    "key": "b",
+                    "name": "Other"
+                },
+                {
+                    "key": "a",
+                    "validations": [
+                        "present_with:f.g1.b"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "b": "y"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be present when f.g1.b is present."
+                ]
+            }
+        },
+        {
+            "name": "present with all",
+            "fields": [
+                {
+                    "key": "b",
+                    "name": "Other"
+                },
+                {
+                    "key": "a",
+                    "validations": [
+                        "present_with_all:f.g1.b"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "b": "y"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be present when f.g1.b are present."
+                ]
+            }
+        },
+        {
+            "name": "required if accepted",
+            "fields": [
+                {
+                    "key": "b",
+                    "name": "Other"
+                },
+                {
+                    "key": "a",
+                    "validations": [
+                        "required_if_accepted:f.g1.b"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "b": "yes"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field is required when f.g1.b is accepted."
+                ]
+            }
+        },
+        {
+            "name": "required if declined",
+            "fields": [
+                {
+                    "key": "b",
+                    "name": "Other"
+                },
+                {
+                    "key": "a",
+                    "validations": [
+                        "required_if_declined:f.g1.b"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "b": "no"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field is required when f.g1.b is declined."
+                ]
+            }
+        },
+        {
+            "name": "required with all",
+            "fields": [
+                {
+                    "key": "b",
+                    "name": "Other"
+                },
+                {
+                    "key": "a",
+                    "validations": [
+                        "required_with_all:f.g1.b"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "b": "y"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field is required when f.g1.b are present."
+                ]
+            }
+        },
+        {
+            "name": "required without all",
+            "fields": [
+                {
+                    "key": "b",
+                    "name": "Other"
+                },
+                {
+                    "key": "a",
+                    "validations": [
+                        "required_without_all:f.g1.b"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": []
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field is required when none of f.g1.b are present."
+                ]
+            }
+        },
+        {
+            "name": "required if null",
+            "fields": [
+                {
+                    "key": "b",
+                    "name": "Other"
+                },
+                {
+                    "key": "a",
+                    "validations": [
+                        "required_if:f.g1.b,null"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "b": null
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field is required when f.g1.b is empty."
+                ]
+            }
+        },
+        {
+            "name": "prohibited",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "prohibited"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "x"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field is prohibited."
+                ]
+            }
+        },
+        {
+            "name": "prohibited if",
+            "fields": [
+                {
+                    "key": "b",
+                    "name": "Other"
+                },
+                {
+                    "key": "a",
+                    "validations": [
+                        "prohibited_if:f.g1.b,x"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "y",
+                        "b": "x"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field is prohibited when f.g1.b is x."
+                ]
+            }
+        },
+        {
+            "name": "prohibited if accepted",
+            "fields": [
+                {
+                    "key": "b",
+                    "name": "Other"
+                },
+                {
+                    "key": "a",
+                    "validations": [
+                        "prohibited_if_accepted:f.g1.b"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "y",
+                        "b": "yes"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field is prohibited when f.g1.b is accepted."
+                ]
+            }
+        },
+        {
+            "name": "prohibited if declined",
+            "fields": [
+                {
+                    "key": "b",
+                    "name": "Other"
+                },
+                {
+                    "key": "a",
+                    "validations": [
+                        "prohibited_if_declined:f.g1.b"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "y",
+                        "b": "no"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field is prohibited when f.g1.b is declined."
+                ]
+            }
+        },
+        {
+            "name": "prohibited unless",
+            "fields": [
+                {
+                    "key": "b",
+                    "name": "Other"
+                },
+                {
+                    "key": "a",
+                    "validations": [
+                        "prohibited_unless:f.g1.b,x"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "y",
+                        "b": "z"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field is prohibited unless f.g1.b is in x."
+                ]
+            }
+        },
+        {
+            "name": "prohibits",
+            "fields": [
+                {
+                    "key": "b",
+                    "name": "Other"
+                },
+                {
+                    "key": "a",
+                    "validations": [
+                        "prohibits:f.g1.b"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "y",
+                        "b": "z"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field prohibits f.g1.b from being present."
+                ]
+            }
+        },
+        {
+            "name": "exclude",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "exclude"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "x"
+                    }
+                }
+            },
+            "validated": []
+        },
+        {
+            "name": "exclude if",
+            "fields": [
+                {
+                    "key": "b",
+                    "name": "Other"
+                },
+                {
+                    "key": "a",
+                    "validations": [
+                        "exclude_if:f.g1.b,x",
+                        "integer"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "y",
+                        "b": "x"
+                    }
+                }
+            },
+            "validated": []
+        },
+        {
+            "name": "exclude unless",
+            "fields": [
+                {
+                    "key": "b",
+                    "name": "Other"
+                },
+                {
+                    "key": "a",
+                    "validations": [
+                        "exclude_unless:f.g1.b,x",
+                        "integer"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "y",
+                        "b": "z"
+                    }
+                }
+            },
+            "validated": []
+        },
+        {
+            "name": "exclude with",
+            "fields": [
+                {
+                    "key": "b",
+                    "name": "Other"
+                },
+                {
+                    "key": "a",
+                    "validations": [
+                        "exclude_with:f.g1.b",
+                        "integer"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "y",
+                        "b": "z"
+                    }
+                }
+            },
+            "validated": []
+        },
+        {
+            "name": "exclude without",
+            "fields": [
+                {
+                    "key": "b",
+                    "name": "Other"
+                },
+                {
+                    "key": "a",
+                    "validations": [
+                        "exclude_without:f.g1.b",
+                        "integer"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "y"
+                    }
+                }
+            },
+            "validated": []
+        },
+        {
+            "name": "doesnt start with",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "doesnt_start_with:ab"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "abc"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must not start with one of the following: ab."
+                ]
+            }
+        },
+        {
+            "name": "doesnt end with",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "doesnt_end_with:bc"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "abc"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must not end with one of the following: bc."
+                ]
+            }
+        },
+        {
+            "name": "timezone",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "timezone"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "Mars/Base"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be a valid timezone."
+                ]
+            }
+        },
+        {
+            "name": "timezone ok",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "timezone"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "Europe/Bratislava"
+                    }
+                }
+            },
+            "validated": {
+                "f": {
+                    "g1": {
+                        "a": "Europe/Bratislava"
+                    }
+                }
+            }
+        },
+        {
+            "name": "ulid",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "ulid"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "x"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be a valid ULID."
+                ]
+            }
+        },
+        {
+            "name": "ulid ok",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "ulid"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "01ARZ3NDEKTSV4RRFFQ69G5FAV"
+                    }
+                }
+            },
+            "validated": {
+                "f": {
+                    "g1": {
+                        "a": "01ARZ3NDEKTSV4RRFFQ69G5FAV"
+                    }
+                }
+            }
+        },
+        {
+            "name": "url protocol",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "url:https"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "http://a.com"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be a valid URL."
+                ]
+            }
+        },
+        {
+            "name": "uuid version",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "uuid:4"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "0193e6a4-0000-7000-8000-000000000001"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be a valid UUID."
+                ]
+            }
+        },
+        {
+            "name": "uuid nil",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "uuid:nil"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "00000000-0000-0000-0000-000000000000"
+                    }
+                }
+            },
+            "validated": {
+                "f": {
+                    "g1": {
+                        "a": "00000000-0000-0000-0000-000000000000"
+                    }
+                }
+            }
+        },
+        {
+            "name": "integer strict",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "integer:strict"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "5"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be an integer."
+                ]
+            }
+        },
+        {
+            "name": "numeric strict",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "numeric:strict"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "5"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be a number."
+                ]
+            }
+        },
+        {
+            "name": "boolean strict",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "boolean:strict"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": 1
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be true or false."
+                ]
+            }
+        },
+        {
+            "name": "accepted number",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "accepted"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": 1
+                    }
+                }
+            },
+            "validated": {
+                "f": {
+                    "g1": {
+                        "a": 1
+                    }
+                }
+            }
+        },
+        {
+            "name": "not in array",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "array",
+                        "not_in:x"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": [
+                            "x"
+                        ]
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The selected A is invalid."
+                ]
+            }
+        },
+        {
+            "name": "nullable string",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "nullable",
+                        "string"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": null
+                    }
+                }
+            },
+            "validated": {
+                "f": {
+                    "g1": {
+                        "a": null
+                    }
+                }
+            }
+        },
+        {
+            "name": "starts with ok",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "starts_with:a"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "abc"
+                    }
+                }
+            },
+            "validated": {
+                "f": {
+                    "g1": {
+                        "a": "abc"
+                    }
+                }
+            }
+        },
+        {
+            "name": "same missing other",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "text",
+                    "validations": [
+                        "same:f.g1.zz"
+                    ]
+                }
+            ],
+            "payload": {
+                "f": {
+                    "g1": {
+                        "a": "x"
+                    }
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must match f.g1.zz."
+                ]
+            }
+        },
+        {
+            "name": "file size",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "file",
+                    "validations": [
+                        "file",
+                        "size:2"
+                    ]
+                }
+            ],
+            "uploads": {
+                "f.g1.a": {
+                    "name": "a.txt",
+                    "base64": "YWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWE="
+                }
+            },
+            "validated": {
+                "f": {
+                    "g1": {
+                        "a": {
+                            "upload": "a.txt"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "name": "file between",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "file",
+                    "validations": [
+                        "file",
+                        "between:3,4"
+                    ]
+                }
+            ],
+            "uploads": {
+                "f.g1.a": {
+                    "name": "a.txt",
+                    "base64": "YWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWE="
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be between 3 and 4 kilobytes."
+                ]
+            }
+        },
+        {
+            "name": "file min",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "file",
+                    "validations": [
+                        "file",
+                        "min:3"
+                    ]
+                }
+            ],
+            "uploads": {
+                "f.g1.a": {
+                    "name": "a.txt",
+                    "base64": "YWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWE="
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be at least 3 kilobytes."
+                ]
+            }
+        },
+        {
+            "name": "file extensions",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "file",
+                    "validations": [
+                        "extensions:pdf"
+                    ]
+                }
+            ],
+            "uploads": {
+                "f.g1.a": {
+                    "name": "a.png",
+                    "base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8DwHwAFBQIAX8jx0gAAAABJRU5ErkJggg=="
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must have one of the following extensions: pdf."
+                ]
+            }
+        },
+        {
+            "name": "file mimetypes",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "file",
+                    "validations": [
+                        "mimetypes:application/pdf"
+                    ]
+                }
+            ],
+            "uploads": {
+                "f.g1.a": {
+                    "name": "a.png",
+                    "base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8DwHwAFBQIAX8jx0gAAAABJRU5ErkJggg=="
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be a file of type: application/pdf."
+                ]
+            }
+        },
+        {
+            "name": "file dimensions",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "file",
+                    "validations": [
+                        "dimensions:min_width=2"
+                    ]
+                }
+            ],
+            "uploads": {
+                "f.g1.a": {
+                    "name": "a.png",
+                    "base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8DwHwAFBQIAX8jx0gAAAABJRU5ErkJggg=="
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field has invalid image dimensions."
+                ]
+            }
+        },
+        {
+            "name": "file dimensions ok",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "file",
+                    "validations": [
+                        "dimensions:width=1,height=1,ratio=1"
+                    ]
+                }
+            ],
+            "uploads": {
+                "f.g1.a": {
+                    "name": "a.png",
+                    "base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8DwHwAFBQIAX8jx0gAAAABJRU5ErkJggg=="
+                }
+            },
+            "validated": {
+                "f": {
+                    "g1": {
+                        "a": {
+                            "upload": "a.png"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "name": "file image on text",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "file",
+                    "validations": [
+                        "image"
+                    ]
+                }
+            ],
+            "uploads": {
+                "f.g1.a": {
+                    "name": "a.txt",
+                    "base64": "YWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWE="
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be an image."
+                ]
+            }
+        },
+        {
+            "name": "file mimes jpg alias",
+            "fields": [
+                {
+                    "key": "a",
+                    "type": "file",
+                    "validations": [
+                        "mimes:jpg"
+                    ]
+                }
+            ],
+            "uploads": {
+                "f.g1.a": {
+                    "name": "a.png",
+                    "base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8DwHwAFBQIAX8jx0gAAAABJRU5ErkJggg=="
+                }
+            },
+            "errors": {
+                "f.g1.a": [
+                    "The A field must be a file of type: jpg."
+                ]
+            }
+        },
+        {
             "name": "unknown rule",
             "fields": [
                 {
