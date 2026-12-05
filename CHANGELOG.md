@@ -6,6 +6,10 @@ All notable changes to `forms-for-laravel` are documented in this file. The form
 
 ## Unreleased
 
+### Fixed
+
+- A blank stored value in a `date` or `datetime` field reads back as stored instead of as the current time.
+
 ## 2.0.0 - 2026-11-07
 
 ### Changed

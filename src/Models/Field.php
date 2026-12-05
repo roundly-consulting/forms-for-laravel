@@ -265,7 +265,8 @@ class Field extends Model
             },
             AttributeType::DateTime => match (true) {
                 $raw instanceof DateTimeInterface => Carbon::instance($raw)->toImmutable(),
-                is_string($raw) => $type->fromStorage($raw),
+                // A blank string would parse as "now": it reads back as stored instead.
+                is_string($raw) && trim($raw) !== '' => $type->fromStorage($raw),
                 default => throw new UnexpectedValueException('not a date'),
             },
             AttributeType::String_ => $raw,

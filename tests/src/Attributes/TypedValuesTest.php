@@ -195,6 +195,8 @@ it('degrades a typed read per value instead of failing the whole reader', functi
     expect(Forms::submissions($form)->first()?->values)->toEqual(['answer' => $stored, 'name' => 'Ann']);
 })->with([
     'date' => ['date', 'garbage'],
+    'blank date' => ['date', ''],
+    'whitespace datetime' => ['datetime', '   '],
     'number' => ['number', 'forty-two'],
     'decimal number' => ['number', '3.5'],
     'float' => ['float', 'n/a'],
