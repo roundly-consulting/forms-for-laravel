@@ -15,6 +15,7 @@ use Illuminate\Database\Eloquent\SoftDeletes;
 use Illuminate\Support\Carbon;
 use RoundlyConsulting\Attributes\Enums\AttributeType;
 use RoundlyConsulting\Forms\Autofill\Autofill;
+use RoundlyConsulting\Forms\Concerns\PurgesSubmissionsWhenForceDeleted;
 use RoundlyConsulting\Forms\Concerns\ReleasesKeyWhenTrashed;
 use RoundlyConsulting\Forms\Database\Factories\FieldFactory;
 use RoundlyConsulting\Forms\Events\FieldCreated;
@@ -56,6 +57,7 @@ class Field extends Model
     /** @use HasFactory<FieldFactory> */
     use HasFactory;
 
+    use PurgesSubmissionsWhenForceDeleted;
     use ReleasesKeyWhenTrashed;
     use SoftDeletes;
 
@@ -347,6 +349,11 @@ class Field extends Model
         }
 
         return $autofill;
+    }
+
+    protected function submissionsColumn(): string
+    {
+        return 'field_id';
     }
 
     protected static function newFactory(): FieldFactory

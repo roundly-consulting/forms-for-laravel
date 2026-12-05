@@ -11,6 +11,7 @@ use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 use Illuminate\Database\Eloquent\SoftDeletes;
+use RoundlyConsulting\Forms\Concerns\PurgesSubmissionsWhenForceDeleted;
 use RoundlyConsulting\Forms\Concerns\ReleasesKeyWhenTrashed;
 use RoundlyConsulting\Forms\Database\Factories\GroupFactory;
 use RoundlyConsulting\Forms\Events\GroupCreated;
@@ -35,6 +36,7 @@ class Group extends Model
     /** @use HasFactory<GroupFactory> */
     use HasFactory;
 
+    use PurgesSubmissionsWhenForceDeleted;
     use ReleasesKeyWhenTrashed;
     use SoftDeletes;
 
@@ -70,6 +72,11 @@ class Group extends Model
     public function fields(): HasMany
     {
         return $this->hasMany(FieldModel::class(), 'group_id');
+    }
+
+    protected function submissionsColumn(): string
+    {
+        return 'group_id';
     }
 
     protected static function newFactory(): GroupFactory

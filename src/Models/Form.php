@@ -11,6 +11,7 @@ use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 use Illuminate\Database\Eloquent\Relations\HasManyThrough;
 use Illuminate\Database\Eloquent\SoftDeletes;
+use RoundlyConsulting\Forms\Concerns\PurgesSubmissionsWhenForceDeleted;
 use RoundlyConsulting\Forms\Concerns\ReleasesKeyWhenTrashed;
 use RoundlyConsulting\Forms\Database\Factories\FormFactory;
 use RoundlyConsulting\Forms\Events\FormCreated;
@@ -36,6 +37,7 @@ class Form extends Model
     /** @use HasFactory<FormFactory> */
     use HasFactory;
 
+    use PurgesSubmissionsWhenForceDeleted;
     use ReleasesKeyWhenTrashed;
     use SoftDeletes;
 
@@ -135,6 +137,11 @@ class Form extends Model
     {
         return $this->through($this->groups())
             ->has(fn (Group $group) => $group->fields());
+    }
+
+    protected function submissionsColumn(): string
+    {
+        return 'form_id';
     }
 
     protected static function newFactory(): FormFactory
