@@ -62,6 +62,12 @@ final readonly class CreateSubmissionAction
 
         $aggregateModel = FormSubmissionModel::class();
 
+        // A trashed submission still holds its uuid (the column is unique): joining it is
+        // refused rather than left to fail on the insert.
+        if ($aggregateModel::query()->onlyTrashed()->where('uuid', $data->uuid)->exists()) {
+            throw SubmissionNotFoundException::forUuid($data->uuid);
+        }
+
         /** @var FormSubmission $aggregate */
         $aggregate = $aggregateModel::query()->createOrFirst(['uuid' => $data->uuid], [
             'form_id' => $data->formId,

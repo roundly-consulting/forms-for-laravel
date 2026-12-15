@@ -100,11 +100,14 @@ final readonly class DraftSubmissionAction
 
         $aggregateModel = FormSubmissionModel::class();
         // Locked, so a second resume of the same draft waits for this one to commit instead of
-        // clearing and inserting alongside it (two rows per field).
-        $aggregate = $aggregateModel::query()->where('uuid', $uuid)->lockForUpdate()->first();
+        // clearing and inserting alongside it (two rows per field). Trashed ones too: a trashed
+        // submission still holds its uuid (the column is unique), so resuming it is refused
+        // rather than left to fail on the insert.
+        $aggregate = $aggregateModel::query()->withTrashed()->where('uuid', $uuid)->lockForUpdate()->first();
 
         $foreignAggregate = $aggregate !== null && (
-            ! $aggregate->isDraft()
+            $aggregate->trashed()
+            || ! $aggregate->isDraft()
             || (string) $aggregate->form_id !== (string) $form->getKey()
             || ! $this->sentBy($aggregate->sender_type, $aggregate->sender_id, $sender)
         );

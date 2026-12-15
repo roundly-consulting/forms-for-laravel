@@ -9,6 +9,8 @@ All notable changes to `forms-for-laravel` are documented in this file. The form
 ### Fixed
 
 - A blank stored value in a `date` or `datetime` field reads back as stored instead of as the current time.
+- Resuming a draft or joining a submission whose whole submission is soft-deleted throws
+  `DraftNotFoundException` / `SubmissionNotFoundException` instead of a unique constraint violation.
 
 ## 2.0.0 - 2026-11-07
 
