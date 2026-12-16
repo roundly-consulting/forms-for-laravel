@@ -6,11 +6,21 @@ All notable changes to `forms-for-laravel` are documented in this file. The form
 
 ## Unreleased
 
+## 2.0.1 - 2026-12-16
+
 ### Fixed
 
 - A blank stored value in a `date` or `datetime` field reads back as stored instead of as the current time.
 - Resuming a draft or joining a submission whose whole submission is soft-deleted throws
   `DraftNotFoundException` / `SubmissionNotFoundException` instead of a unique constraint violation.
+- Two concurrent resumes of the same draft no longer both store their answers: the draft is locked
+  while it is resumed, so each field keeps one row.
+- Force-deleting a form, group or field purges its submissions' uploads (files and media rows)
+  instead of leaving them behind after the database cascade.
+- A field that stores a plain value is validated on that value even when the request also carries
+  an upload at the same path.
+- The `reviews_disabled` message names the setting through a `:setting` placeholder (en, sk); the
+  text is unchanged.
 
 ## 2.0.0 - 2026-11-07
 
